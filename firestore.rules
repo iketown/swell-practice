@@ -200,6 +200,21 @@ service cloud.firestore {
     match /moneySettings/{settingId} {
       allow read, write: if false;
     }
+
+    // Venue history is read and written only by the password-gated /venues
+    // server code (Admin SDK), which checks venue-editor access on every edit.
+    match /venueActs/{actId} {
+      allow read, write: if false;
+    }
+    match /venues/{venueId} {
+      allow read, write: if false;
+    }
+    match /venueShows/{showId} {
+      allow read, write: if false;
+    }
+    match /venueEditors/{email} {
+      allow read, write: if false;
+    }
     match /gearAgentCheckIns/{operationId} {
       // Ronnie's idempotency receipts are written only by the authenticated API.
       allow read, write: if false;

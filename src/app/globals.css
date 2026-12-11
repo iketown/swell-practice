@@ -673,3 +673,28 @@
     }
   }
 }
+
+/* Venue history map popups (built as plain DOM by venue-map.tsx). */
+.venue-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 0.8125rem;
+  color: #2c2a28;
+}
+.venue-popup strong {
+  font-size: 0.875rem;
+  padding-right: 1rem;
+}
+.venue-popup-place {
+  color: #6b6560;
+}
+.venue-popup ul {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  columns: 2;
+  column-gap: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}

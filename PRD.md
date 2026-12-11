@@ -68,6 +68,7 @@ This is not the public marketing site and not the full band OS. It is a practica
 | `/assignments/[songSlug]` | Legacy compatibility redirect to the canonical `/assignments` board. |
 | `/members` | Password-protected member directory, linked as BAND from the homepage. |
 | `/members/[memberSlug]` | Password-protected, read-only member page with a band picker and effective parts by song. |
+| `/venues` | Password-protected venue history map for management: every venue an act has played, searchable by state, region group, country, city or venue, with dates. Venue editors (admin sign-in) can add and correct venues and dates. |
 
 Admin controls may appear inline on song pages when the current user is an admin.
 
@@ -541,6 +542,51 @@ An override row is present only when its `partSlugs` differ from the member-song
 Traffic data is server-only. Firestore client rules expose no traffic collection reads or writes. The public tracking route accepts only a validated song path and known query-field shapes, while the traffic dashboard API requires an administrator Firebase session. Exact IP, browser ID, and the `member` URL value are identification clues rather than proof: IPs can be shared or reassigned, and query parameters can be copied or edited.
 
 This nested structure keeps song pages simple and makes all assets song-scoped. Part pages can use a collection group query against `parts`, filtering by part slug document ID or stored `slug`.
+
+### Venue history: `venueActs`, `venues`, `venueShows`, `venueEditors`
+
+A research tool for booking: every venue an act has played and when. Seeded from Ike's "Beach Boys venue history (Ike, 2015–2026)" spreadsheet; Firestore is the master copy after the import. Totals (date counts, first/last played) are always derived from `venueShows`, never stored.
+
+```ts
+// venueActs/{actId}   e.g. beach-boys, the-swell, other tributes
+{ name: string; sortOrder: number }
+
+// venues/{venueId}    one physical place; id = slug of name + city + region
+{
+  name: string;
+  formerNames: string[];          // renames and merged duplicates; searchable
+  city: string;
+  region: string;                 // state/province code, or England/Scotland/Wales
+  country: string;                // "US", "CA" (Canada), "UK", or a country name
+  lat: number | null;
+  lng: number | null;
+  precision: "exact" | "approximate" | "city" | "none";
+  locationSource: string;         // osm | photon | osm-city | manual | none
+  notes: string;
+  source: "spreadsheet" | "app";
+  deleted: boolean;               // soft delete; mergedInto?: venueId when merged
+  updatedAt: Timestamp;
+  updatedBy: string;              // editor email or "spreadsheet import"
+}
+
+// venueShows/{showId} one date at one venue by one act
+{
+  venueId: string;
+  actId: string;
+  date: string;                   // YYYY-MM-DD
+  type: "public" | "private";      // cruise dates count as public
+  notes: string;
+  source: string;                 // spreadsheet provenance, or "app"
+  deleted: boolean;
+  updatedAt: Timestamp;
+  updatedBy: string;
+}
+
+// venueEditors/{email}  people a master admin has allowed to edit venue history
+{ addedBy: string; addedAt: Timestamp }
+```
+
+All four collections are server-only (client rules deny everything). `/venues` checks a password cookie (`VENUE_ACCESS_PASSWORD`, signed with `VENUE_SESSION_SECRET` or `BAND_SESSION_SECRET`, 90 days) and reads through the Admin SDK with a one-hour cache that every edit expires. Edits go through `/api/venue-history`, which verifies the Firebase ID token: master admins (`NEXT_PUBLIC_ADMIN_EMAILS`) and emails in `venueEditors` may edit; only master admins may add or remove editors. Adding an editor creates their Firebase Auth account if needed and returns a set-password link; the editor role grants nothing outside venue history. Deleting a venue requires it to have no dates; duplicates are merged instead (dates move, the old name becomes a former name). Coordinates come from OpenStreetMap (Nominatim and Photon), whose results may be stored; the map is drawn with Mapbox GL (`NEXT_PUBLIC_MAPBOX_TOKEN`). Import tooling lives in `tools/venue-history/`.
 
 ## 10. Firebase Storage Paths
 

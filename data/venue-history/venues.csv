@@ -1,0 +1,773 @@
+Venue,City,State/Prov,Country,Type,Shows,Last played,Years since last,First played,All dates
+Gogue Performing Arts Center,Auburn,AL,US,Public,2.0,2021-10-05,5.2,2020-02-13,"2020-02-13, 2021-10-05"
+Alabama Theatre,Birmingham,AL,US,Public,3.0,2023-10-05,3.2,2017-11-04,"2017-11-04, 2020-02-12, 2023-10-05"
+Von Braun Center,Huntsville,AL,US,Public,1.0,2023-10-04,3.2,2023-10-04,2023-10-04
+Montgomery Performing Arts Centre,Montgomery,AL,US,Public,1.0,2023-05-17,3.6,2023-05-17,2023-05-17
+The Amphitheater at The Wharf,Orange Beach,AL,US,Public,1.0,2015-05-23,11.6,2015-05-23,2015-05-23
+Oxford Performing Arts Center,Oxford,AL,US,Public,1.0,2021-12-10,5,2021-12-10,2021-12-10
+Tuscaloosa Amphitheater,Tuscaloosa,AL,US,Public,1.0,2021-10-14,5.2,2021-10-14,2021-10-14
+First Financial Music Hall (formerly Griffin Music Hall),El Dorado,AR,US,Public,2.0,2024-07-19,2.4,2017-11-01,"2017-11-01, 2024-07-19"
+Walton Arts Center,Fayetteville,AR,US,Public,1.0,2023-09-27,3.2,2023-09-27,2023-09-27
+Oaklawn Racing Casino Resort,Hot Springs,AR,US,Public,1.0,2023-10-01,3.2,2023-10-01,2023-10-01
+Cliff Castle Casino,Camp Verde,AZ,US,Public,1.0,2015-06-27,11.5,2015-06-27,2015-06-27
+Tumbleweed Park,Chandler,AZ,US,Public,2.0,2022-03-18,4.7,2018-03-11,"2018-03-11, 2022-03-18"
+Wild Horse Pass Hotel & Casino,Chandler,AZ,US,Public,3.0,2026-02-22,0.8,2023-09-22,"2023-09-22, 2025-05-02, 2026-02-22"
+Fort McDowell Casino,Fort McDowell,AZ,US,Public,1.0,2016-06-25,10.5,2016-06-25,2016-06-25
+Ikeda Theater (Mesa Arts Center),Mesa,AZ,US,Public,1.0,2017-09-17,9.2,2017-09-17,2017-09-17
+Valle del Oro RV Resort,Mesa,AZ,US,Private/Corporate,1.0,2020-03-04,6.8,2020-03-04,2020-03-04
+Arizona State Fairgrounds,Phoenix,AZ,US,Public,1.0,2020-10-25,6.1,2020-10-25,2020-10-25
+Yavapai College Performance Hall,Prescott,AZ,US,Public,1.0,2017-09-18,9.2,2017-09-18,2017-09-18
+Encanterra Country Club,San Tan Valley,AZ,US,Private/Corporate,1.0,2015-03-28,11.7,2015-03-28,2015-03-28
+Talking Stick Resort,Scottsdale,AZ,US,Public,1.0,2024-04-26,2.6,2024-04-26,2024-04-26
+The Phoenician,Scottsdale,AZ,US,Private/Corporate,1.0,2017-05-02,9.6,2017-05-02,2017-05-02
+Anselmo Valencia Tori Amphitheater (Casino del Sol),Tucson,AZ,US,Public,2.0,2025-05-03,1.6,2021-11-12,"2021-11-12, 2025-05-03"
+Del Webb (Wickenburg Ranch),Wickenburg,AZ,US,Private/Corporate,1.0,2021-11-14,5.1,2021-11-14,2021-11-14
+The Canyon,Agoura Hills,CA,US,Public,1.0,2023-09-04,3.3,2023-09-04,2023-09-04
+Anaheim Convention Center,Anaheim,CA,US,Private/Corporate,1.0,2019-06-03,7.5,2019-06-03,2019-06-03
+Los Angeles County Arboretum & Botanic Garden,Arcadia,CA,US,Public,1.0,2016-06-26,10.5,2016-06-26,2016-06-26
+Cal Poly Humboldt,Arcata,CA,US,Public,1.0,2024-10-19,2.1,2024-10-19,2024-10-19
+Bright House Networks Amphitheatre,Bakersfield,CA,US,Public,1.0,2016-09-09,10.3,2016-09-09,2016-09-09
+Kern County Fair,Bakersfield,CA,US,Public,1.0,2015-09-23,11.2,2015-09-23,2015-09-23
+Beverly Wilshire,Beverly Hills,CA,US,Private/Corporate,1.0,2018-01-30,8.9,2018-01-30,2018-01-30
+The Beverly Hilton,Beverly Hills,CA,US,Private/Corporate,2.0,2022-05-04,4.6,2015-11-05,"2015-11-05, 2022-05-04"
+Cache Creek Casino Resort,Brooks,CA,US,Public,2.0,2022-09-09,4.3,2015-06-20,"2015-06-20, 2022-09-09"
+Gnarlywood Studios,Carlsbad,CA,US,Public,1.0,2021-06-04,5.5,2021-06-04,2021-06-04
+Cerritos Center for the Performing Arts,Cerritos,CA,US,Public,2.0,2019-12-08,7,2017-09-24,"2017-09-24, 2019-12-08"
+Laxson Auditorium,Chico,CA,US,Public,1.0,2022-09-07,4.3,2022-09-07,2022-09-07
+Chukchansi Gold Resort & Casino,Coarsegold,CA,US,Public,1.0,2021-09-11,5.2,2021-09-11,2021-09-11
+Rolling Hills Casino,Corning,CA,US,Public,1.0,2021-09-09,5.3,2021-09-09,2021-09-09
+Segerstrom Center for the Arts,Costa Mesa,CA,US,Public,3.0,2017-03-04,9.8,2016-01-24,"2016-01-24, 2017-03-03, 2017-03-04"
+Laguna Cliffs Marriott Resort & Spa,Dana Point,CA,US,Private/Corporate,1.0,2015-11-07,11.1,2015-11-07,2015-11-07
+Monarch Beach Resort,Dana Point,CA,US,Private/Corporate,1.0,2021-11-11,5.1,2021-11-11,2021-11-11
+Waldorf Astoria Monarch Beach,Dana Point,CA,US,Private/Corporate,1.0,2026-10-03,0.2,2026-10-03,2026-10-03
+Del Mar Fairgrounds,Del Mar,CA,US,Public,2.0,2023-10-28,3.1,2020-10-24,"2020-10-24, 2023-10-28"
+The Big Fresno Fair,Fresno,CA,US,Public,1.0,2023-10-12,3.2,2023-10-12,2023-10-12
+Table Mountain Casino,Friant,CA,US,Public,1.0,2025-08-15,1.3,2025-08-15,2025-08-15
+Hyatt Regency Huntington Beach,Huntington Beach,CA,US,Private/Corporate,1.0,2016-04-25,10.6,2016-04-25,2016-04-25
+Paséa Hotel & Spa,Huntington Beach,CA,US,Private/Corporate,1.0,2024-03-16,2.7,2024-03-16,2024-03-16
+The Vintage Club,Indian Wells,CA,US,Private/Corporate,1.0,2024-02-19,2.8,2024-02-19,2024-02-19
+Stagecoach Festival,Indio,CA,US,Public,1.0,2024-04-28,2.6,2024-04-28,2024-04-28
+Lancaster Performing Arts Center,Lancaster,CA,US,Public,1.0,2019-12-02,7,2019-12-02,2019-12-02
+The Venue at Thunder Valley Casino Resort,Lincoln,CA,US,Public,3.0,2025-11-21,1.1,2016-06-18,"2016-06-18, 2023-03-18, 2025-11-21"
+Terrace Theater (Long Beach Performing Arts Center),Long Beach,CA,US,Public,1.0,2025-08-10,1.3,2025-08-10,2025-08-10
+Greek Theatre,Los Angeles,CA,US,Public,2.0,2024-08-30,2.3,2022-08-07,"2022-08-07, 2024-08-30"
+Hollywood Bowl,Los Angeles,CA,US,Public,6.0,2026-07-04,0.4,2023-07-02,"2023-07-02, 2023-07-03, 2023-07-04, 2026-07-02, 2026-07-03, 2026-07-04"
+Madera District Fair,Madera,CA,US,Public,1.0,2022-09-10,4.3,2022-09-10,2022-09-10
+Mary Stuart Rogers Theater (Gallo Center for the Arts),Modesto,CA,US,Public,1.0,2018-02-28,8.8,2018-02-28,2018-02-28
+Golden State Theatre,Monterey,CA,US,Public,3.0,2021-09-16,5.2,2016-01-22,"2016-01-22, 2017-03-10, 2021-09-16"
+Uptown Theatre,Napa,CA,US,Public,4.0,2021-09-14,5.2,2016-01-27,"2016-01-27, 2017-03-11, 2017-03-12, 2021-09-14"
+Village Lawn at The Meritage Resort (Blue Note Napa),Napa,CA,US,Public,1.0,2025-10-12,1.2,2025-10-12,2025-10-12
+Cerritos College Performing Arts Center,Norwalk,CA,US,Public,1.0,2024-11-21,2.1,2024-11-21,2024-11-21
+Pala Casino Starlight Theater,Pala,CA,US,Public,1.0,2016-06-17,10.5,2016-06-17,2016-06-17
+McCallum Theatre,Palm Desert,CA,US,Public,3.0,2019-12-01,7,2016-11-20,"2016-11-20, 2018-03-04, 2019-12-01"
+Palmdale Amphitheater,Palmdale,CA,US,Public,1.0,2025-08-16,1.3,2025-08-16,2025-08-16
+Vina Robles Amphitheatre,Paso Robles,CA,US,Public,3.0,2024-08-29,2.3,2021-09-18,"2021-09-18, 2023-07-05, 2024-08-29"
+Sonoma-Marin Fairgrounds,Petaluma,CA,US,Public,1.0,2015-06-25,11.5,2015-06-25,2015-06-25
+Alameda County Fair,Pleasanton,CA,US,Public,2.0,2026-07-01,0.4,2015-06-24,"2015-06-24, 2026-07-01"
+LA County Fair,Pomona,CA,US,Public,2.0,2022-05-08,4.6,2015-09-24,"2015-09-24, 2022-05-08"
+Agua Caliente Casino (The Show),Rancho Mirage,CA,US,Public,4.0,2025-11-22,1.1,2022-02-18,"2022-02-18, 2023-03-17, 2024-11-23, 2025-11-22"
+Cascade Theatre,Redding,CA,US,Public,1.0,2022-09-08,4.3,2022-09-08,2022-09-08
+Redding Civic Auditorium,Redding,CA,US,Public,1.0,2024-08-27,2.3,2024-08-27,2024-08-27
+BeachLife Festival (Seaside Lagoon),Redondo Beach,CA,US,Public,1.0,2025-05-04,1.6,2025-05-04,2025-05-04
+Fox Theatre,Redwood City,CA,US,Public,1.0,2016-01-21,10.9,2016-01-21,2016-01-21
+UC Riverside,Riverside,CA,US,Private/Corporate,1.0,2022-11-19,4.1,2022-11-19,2022-11-19
+Graton Resort & Casino,Rohnert Park,CA,US,Public,2.0,2026-04-04,0.7,2023-07-07,"2023-07-07, 2026-04-04"
+Green Music Center (Sonoma State),Rohnert Park,CA,US,Public,2.0,2024-08-28,2.3,2021-09-17,"2021-09-17, 2024-08-28"
+California State Fair,Sacramento,CA,US,Public,1.0,2024-07-26,2.4,2024-07-26,2024-07-26
+Sacramento Community Center Theater,Sacramento,CA,US,Public,1.0,2017-09-21,9.2,2017-09-21,2017-09-21
+Humphreys Concerts by the Bay,San Diego,CA,US,Public,2.0,2017-09-23,9.2,2015-09-20,"2015-09-20, 2017-09-23"
+Petco Park,San Diego,CA,US,Public,2.0,2022-05-13,4.6,2021-05-29,"2021-05-29, 2022-05-13"
+The Rady Shell at Jacobs Park,San Diego,CA,US,Public,5.0,2026-06-27,0.5,2022-08-06,"2022-08-06, 2023-07-01, 2024-09-01, 2025-08-09, 2026-06-27"
+USS Midway Museum,San Diego,CA,US,Private/Corporate,1.0,2018-02-02,8.9,2018-02-02,2018-02-02
+Plaza de César Chávez,San Jose,CA,US,Public,1.0,2024-07-28,2.4,2024-07-28,2024-07-28
+Performing Arts Center (Christopher Cohan Center),San Luis Obispo,CA,US,Public,1.0,2016-01-28,10.9,2016-01-28,2016-01-28
+Hearst Castle,San Simeon,CA,US,Private/Corporate,1.0,2016-09-10,10.3,2016-09-10,2016-09-10
+Arlington Theatre,Santa Barbara,CA,US,Public,1.0,2017-03-08,9.8,2017-03-08,2017-03-08
+Fox Wine Co.,Santa Barbara,CA,US,Public,1.0,2023-08-26,3.3,2023-08-26,2023-08-26
+Granada Theatre,Santa Barbara,CA,US,Public,1.0,2016-01-30,10.9,2016-01-30,2016-01-30
+Santa Clarita Performing Arts Center at College of the Canyons,Santa Clarita,CA,US,Public,1.0,2019-12-04,7,2019-12-04,2019-12-04
+Jonathan Club,Santa Monica,CA,US,Private/Corporate,1.0,2017-10-18,9.1,2017-10-18,2017-10-18
+Luther Burbank Center for the Arts,Santa Rosa,CA,US,Public,1.0,2016-11-17,10.1,2016-11-17,2016-11-17
+Chumash Casino Resort,Santa Ynez,CA,US,Public,2.0,2024-11-22,2.1,2020-03-06,"2020-03-06, 2024-11-22"
+The Mountain Winery,Saratoga,CA,US,Public,7.0,2025-08-17,1.3,2015-09-26,"2015-09-26, 2016-09-11, 2017-09-22, 2021-09-15, 2022-09-11, 2023-07-06, 2025-08-17"
+Bob Hope Theatre,Stockton,CA,US,Public,1.0,2016-11-18,10.1,2016-11-18,2016-11-18
+Pechanga Resort Casino,Temecula,CA,US,Public,4.0,2026-06-28,0.5,2023-03-16,"2023-03-16, 2024-08-31, 2025-08-08, 2026-06-28"
+Fred Kavli Theatre (Thousand Oaks Civic Arts Plaza),Thousand Oaks,CA,US,Public,4.0,2019-12-07,7,2015-09-25,"2015-09-25, 2016-11-19, 2018-03-03, 2019-12-07"
+Martis Camp Clubhouse,Truckee,CA,US,Private/Corporate,1.0,2024-07-27,2.4,2024-07-27,2024-07-27
+Adventist Health Amphitheater,Tulare,CA,US,Public,1.0,2026-06-26,0.5,2026-06-26,2026-06-26
+Ventura County Fairgrounds,Ventura,CA,US,Public,2.0,2022-08-08,4.3,2020-10-23,"2020-10-23, 2022-08-08"
+Visalia Fox Theatre,Visalia,CA,US,Public,3.0,2019-12-05,7,2016-01-29,"2016-01-29, 2018-03-01, 2019-12-05"
+Hard Rock Live Sacramento,Wheatland,CA,US,Public,1.0,2024-11-24,2,2024-11-24,2024-11-24
+school reunion,Whittier,CA,US,Private/Corporate,1.0,2016-10-22,10.1,2016-10-22,2016-10-22
+Belly Up Aspen,Aspen,CO,US,Public,1.0,2021-08-03,5.4,2021-08-03,2021-08-03
+Wheeler Opera House,Aspen,CO,US,Public,1.0,2016-12-28,10,2016-12-28,2016-12-28
+Vilar Performing Arts Center,Beaver Creek,CO,US,Public,2.0,2015-12-29,11,2015-12-28,"2015-12-28, 2015-12-29"
+Amphitheater at Philip S. Miller Park,Castle Rock,CO,US,Public,1.0,2021-08-05,5.3,2021-08-05,2021-08-05
+Ford Amphitheater,Colorado Springs,CO,US,Public,1.0,2024-08-16,2.3,2024-08-16,2024-08-16
+Pikes Peak Center,Colorado Springs,CO,US,Public,2.0,2021-08-04,5.4,2016-12-27,"2016-12-27, 2021-08-04"
+Levitt Pavilion Denver,Denver,CO,US,Public,1.0,2024-08-14,2.3,2024-08-14,2024-08-14
+Paramount Theatre,Denver,CO,US,Public,1.0,2016-12-30,9.9,2016-12-30,2016-12-30
+Las Colonias Park Amphitheater,Grand Junction,CO,US,Public,2.0,2024-08-17,2.3,2021-08-08,"2021-08-08, 2024-08-17"
+Budweiser Events Center,Loveland,CO,US,Public,1.0,2016-12-29,9.9,2016-12-29,2016-12-29
+Red Rocks Amphitheatre,Morrison,CO,US,Public,1.0,2025-08-03,1.4,2025-08-03,2025-08-03
+Gerald R. Ford Amphitheater,Vail,CO,US,Public,1.0,2024-08-15,2.3,2024-08-15,2024-08-15
+Hartford HealthCare Amphitheater,Bridgeport,CT,US,Public,3.0,2024-05-24,2.5,2021-08-29,"2021-08-29, 2022-08-19, 2024-05-24"
+Roger Sherman Baldwin Park,Greenwich,CT,US,Public,1.0,2019-05-25,7.5,2019-05-25,2019-05-25
+Foxwoods Resort Casino,Mashantucket,CT,US,Public,2.0,2025-06-26,1.5,2022-11-26,"2022-11-26, 2025-06-26"
+College Street Music Hall,New Haven,CT,US,Public,1.0,2016-11-06,10.1,2016-11-06,2016-11-06
+The Ridgefield Playhouse,Ridgefield,CT,US,Public,3.0,2023-11-18,3.1,2015-07-09,"2015-07-09, 2017-08-16, 2023-11-18"
+Simsbury Meadows Performing Arts Center,Simsbury,CT,US,Public,1.0,2015-08-12,11.3,2015-08-12,2015-08-12
+Mohegan Sun,Uncasville,CT,US,Public,3.0,2024-09-27,2.2,2016-02-15,"2016-02-15, 2021-12-31, 2024-09-27"
+Toyota Oakdale Theatre,Wallingford,CT,US,Public,1.0,2023-11-15,3.1,2023-11-15,2023-11-15
+Andrew W. Mellon Auditorium,Washington,DC,US,Private/Corporate,1.0,2017-01-18,9.9,2017-01-18,2017-01-18
+Kennedy Center,Washington,DC,US,Public,1.0,2016-07-19,10.4,2016-07-19,2016-07-19
+Ronald Reagan Building and International Trade Center,Washington,DC,US,Private/Corporate,1.0,2023-10-26,3.1,2023-10-26,2023-10-26
+Freeman Arts Pavilion (The Freeman Stage),Selbyville,DE,US,Public,4.0,2025-07-02,1.4,2015-07-02,"2015-07-02, 2016-07-14, 2021-08-25, 2025-07-02"
+The Grand Opera House,Wilmington,DE,US,Public,2.0,2024-06-23,2.5,2016-07-13,"2016-07-13, 2024-06-23"
+The Ritz-Carlton Amelia Island,Amelia Island,FL,US,Private/Corporate,1.0,2017-05-06,9.6,2017-05-06,2017-05-06
+Alan Jay Wildstein Center for the Performing Arts,Avon Park,FL,US,Public,1.0,2016-12-11,10,2016-12-11,2016-12-11
+EPCOT (America Gardens Theatre),Bay Lake (Walt Disney World),FL,US,Public,4.0,2026-11-12,0.1,2025-11-16,"2025-11-16, 2025-11-17, 2026-11-11, 2026-11-12"
+Ruth Eckerd Hall,Clearwater,FL,US,Public,7.0,2023-02-22,3.8,2016-02-29,"2016-02-29, 2016-12-13, 2018-02-13, 2019-02-28, 2020-02-15, 2021-05-16, 2023-02-22"
+The Sound at Coachman Park (Clearwater Jazz Holiday),Clearwater,FL,US,Public,1.0,2023-10-19,3.1,2023-10-19,2023-10-19
+Seminole Casino Coconut Creek,Coconut Creek,FL,US,Public,1.0,2023-03-02,3.8,2023-03-02,2023-03-02
+Coral Springs Center for the Arts,Coral Springs,FL,US,Public,2.0,2020-02-21,6.8,2018-02-11,"2018-02-11, 2020-02-21"
+Peabody Auditorium,Daytona Beach,FL,US,Public,1.0,2016-03-01,10.8,2016-03-01,2016-03-01
+Broward Center for the Performing Arts,Fort Lauderdale,FL,US,Public,2.0,2025-03-01,1.8,2022-03-03,"2022-03-03, 2025-03-01"
+Las Olas Oceanside Park,Fort Lauderdale,FL,US,Public,1.0,2021-07-04,5.4,2021-07-04,2021-07-04
+Barbara B. Mann Performing Arts Hall,Fort Myers,FL,US,Public,4.0,2024-03-08,2.8,2016-12-14,"2016-12-14, 2019-02-26, 2022-03-01, 2024-03-08"
+Sunrise Theatre,Fort Pierce,FL,US,Public,5.0,2024-03-03,2.8,2016-02-28,"2016-02-28, 2018-02-15, 2019-03-06, 2020-02-22, 2024-03-03"
+Hard Rock Live (Seminole Hard Rock Hollywood),Hollywood,FL,US,Public,4.0,2025-11-14,1.1,2016-02-27,"2016-02-27, 2019-02-27, 2024-03-09, 2025-11-14"
+Seminole Casino Hotel Immokalee,Immokalee,FL,US,Public,1.0,2026-03-27,0.7,2026-03-27,2026-03-27
+Florida Theatre,Jacksonville,FL,US,Public,1.0,2017-01-28,9.9,2017-01-28,2017-01-28
+Metropolitan Park,Jacksonville,FL,US,Public,1.0,2015-05-16,11.6,2015-05-16,2015-05-16
+Admiral's Cove,Jupiter,FL,US,Private/Corporate,1.0,2024-03-23,2.7,2024-03-23,2024-03-23
+Trump National Golf Club Jupiter,Jupiter,FL,US,Private/Corporate,1.0,2026-04-16,0.7,2026-04-16,2026-04-16
+Coffee Butler Amphitheater (Key West Amphitheater),Key West,FL,US,Public,3.0,2026-03-29,0.7,2022-03-06,"2022-03-06, 2025-02-28, 2026-03-29"
+Opal Key Resort,Key West,FL,US,Private/Corporate,1.0,2026-01-29,0.9,2026-01-29,2026-01-29
+Sunset Green,Key West,FL,US,Public,1.0,2019-04-04,7.7,2019-04-04,2019-04-04
+JW Marriott Marco Island,Marco Island,FL,US,Private/Corporate,1.0,2022-06-04,4.5,2022-06-04,2022-06-04
+King Center for the Performing Arts,Melbourne,FL,US,Public,6.0,2026-03-24,0.7,2016-02-26,"2016-02-26, 2019-03-07, 2020-02-20, 2023-03-01, 2025-03-05, 2026-03-24"
+Adrienne Arsht Center for the Performing Arts,Miami,FL,US,Public,1.0,2016-12-15,10,2016-12-15,2016-12-15
+Norwegian Pearl (cruise),Miami,FL,US,Cruise,1.0,2022-03-25,4.7,2022-03-25,2022-03-25
+loanDepot park (Marlins stadium),Miami,FL,US,Public,1.0,2021-05-15,5.6,2021-05-15,2021-05-15
+Artis—Naples,Naples,FL,US,Public,4.0,2025-03-02,1.8,2018-02-18,"2018-02-18, 2020-02-16, 2023-02-26, 2025-03-02"
+Thrasher-Horne Center,Orange Park,FL,US,Public,1.0,2019-03-01,7.8,2019-03-01,2019-03-01
+Bayside Stadium at SeaWorld Orlando,Orlando,FL,US,Public,1.0,2026-03-22,0.7,2026-03-22,2026-03-22
+Dr. Phillips Center for the Performing Arts,Orlando,FL,US,Public,4.0,2023-10-22,3.1,2019-03-02,"2019-03-02, 2020-02-19, 2021-05-13, 2023-10-22"
+Hard Rock Live Orlando,Orlando,FL,US,Public,2.0,2023-02-28,3.8,2015-04-10,"2015-04-10, 2023-02-28"
+Lake Nona Town Center,Orlando,FL,US,Private/Corporate,1.0,2026-01-27,0.9,2026-01-27,2026-01-27
+Orlando World Center Marriott,Orlando,FL,US,Private/Corporate,1.0,2019-07-30,7.4,2019-07-30,2019-07-30
+Universal Studios Florida,Orlando,FL,US,Public,1.0,2018-02-10,8.8,2018-02-10,2018-02-10
+Glazer Hall,Palm Beach,FL,US,Public,1.0,2026-03-28,0.7,2026-03-28,2026-03-28
+Saenger Theatre,Pensacola,FL,US,Public,1.0,2021-10-13,5.2,2021-10-13,2021-10-13
+Florida Strawberry Festival (Wish Farms Soundstage),Plant City,FL,US,Public,3.0,2025-03-07,1.8,2022-03-04,"2022-03-04, 2024-03-01, 2025-03-07"
+Pompano Beach Amphitheater,Pompano Beach,FL,US,Public,1.0,2023-10-21,3.1,2023-10-21,2023-10-21
+Ponte Vedra Concert Hall,Ponte Vedra Beach,FL,US,Public,1.0,2026-01-26,0.9,2026-01-26,2026-01-26
+Van Wezel Performing Arts Hall,Sarasota,FL,US,Public,6.0,2023-02-21,3.8,2016-02-25,"2016-02-25, 2016-12-12, 2018-02-14, 2019-02-25, 2020-02-18, 2023-02-21"
+St. Augustine Amphitheatre,St. Augustine,FL,US,Public,5.0,2025-03-08,1.8,2021-05-14,"2021-05-14, 2022-03-05, 2023-02-25, 2024-03-02, 2025-03-08"
+The Tracy Performing Arts Center,Sumterville,FL,US,Public,1.0,2025-03-09,1.8,2025-03-09,2025-03-09
+Capital City Amphitheater,Tallahassee,FL,US,Public,1.0,2015-05-15,11.6,2015-05-15,2015-05-15
+Ruby Diamond Concert Hall (FSU),Tallahassee,FL,US,Public,1.0,2020-02-14,6.8,2020-02-14,2020-02-14
+Busch Gardens Tampa Bay,Tampa,FL,US,Public,1.0,2026-04-26,0.6,2026-04-26,2026-04-26
+Seminole Hard Rock Hotel & Casino Tampa,Tampa,FL,US,Public,2.0,2026-03-26,0.7,2022-12-31,"2022-12-31, 2026-03-26"
+Tampa Marriott Waterside,Tampa,FL,US,Private/Corporate,1.0,2018-04-14,8.7,2018-04-14,2018-04-14
+Sharon L. Morse Performing Arts Center,The Villages,FL,US,Public,11.0,2024-03-07,2.8,2016-12-17,"2016-12-17, 2016-12-18, 2017-05-12, 2019-03-03, 2019-03-04, 2020-02-23, 2020-02-24, 2022-02-27, 2022-02-28, 2023-02-23, 2024-03-07"
+Kravis Center for the Performing Arts,West Palm Beach,FL,US,Public,3.0,2025-03-06,1.8,2016-12-16,"2016-12-16, 2018-02-16, 2025-03-06"
+Mar-a-Lago Club,West Palm Beach,FL,US,Private/Corporate,1.0,2024-12-28,2,2024-12-28,2024-12-28
+Palm Beach Zoo at Dreher Park,West Palm Beach,FL,US,Private/Corporate,1.0,2023-02-04,3.8,2023-02-04,2023-02-04
+The Classic Center,Athens,GA,US,Public,1.0,2017-04-05,9.7,2017-04-05,2017-04-05
+Atlanta Botanical Garden,Atlanta,GA,US,Public,1.0,2015-07-24,11.4,2015-07-24,2015-07-24
+Cobb Energy Performing Arts Centre,Atlanta,GA,US,Public,4.0,2026-07-17,0.4,2017-01-25,"2017-01-25, 2017-12-02, 2020-02-26, 2026-07-17"
+Anderson Music Hall,Hiawassee,GA,US,Public,2.0,2023-05-19,3.6,2017-12-01,"2017-12-01, 2023-05-19"
+Sweetland Amphitheatre,LaGrange,GA,US,Public,1.0,2017-04-07,9.7,2017-04-07,2017-04-07
+Macon City Auditorium,Macon,GA,US,Public,1.0,2023-05-18,3.6,2023-05-18,2023-05-18
+Johnny Mercer Theatre,Savannah,GA,US,Public,2.0,2023-05-21,3.6,2017-11-05,"2017-11-05, 2023-05-21"
+Savannah Convention Center,Savannah,GA,US,Private/Corporate,1.0,2016-06-08,10.5,2016-06-08,2016-06-08
+The Bowl at Sugar Hill,Sugar Hill,GA,US,Public,1.0,2023-08-13,3.3,2023-08-13,2023-08-13
+Wild Adventures Theme Park,Valdosta,GA,US,Public,3.0,2026-07-18,0.4,2017-04-08,"2017-04-08, 2023-05-20, 2026-07-18"
+Blaisdell Center,Honolulu,HI,US,Public,1.0,2016-09-03,10.3,2016-09-03,2016-09-03
+Hawaii Theatre,Honolulu,HI,US,Public,3.0,2024-02-22,2.8,2019-04-09,"2019-04-09, 2024-02-21, 2024-02-22"
+Maui Arts & Cultural Center,Kahului,HI,US,Public,1.0,2019-04-12,7.7,2019-04-12,2019-04-12
+Old Koloa Sugar Mill,Koloa,HI,US,Public,1.0,2019-04-10,7.7,2019-04-10,2019-04-10
+Kauai Marriott Resort,Lihue,HI,US,Private/Corporate,1.0,2016-09-02,10.3,2016-09-02,2016-09-02
+Hilton Waikoloa Village,Waikoloa Village,HI,US,Private/Corporate,1.0,2016-09-04,10.3,2016-09-04,2016-09-04
+Grand Wailea,Wailea,HI,US,Private/Corporate,1.0,2016-08-31,10.3,2016-08-31,2016-08-31
+Mauna Kea Beach Hotel,Waimea,HI,US,Private/Corporate,1.0,2024-02-23,2.8,2024-02-23,2024-02-23
+Stephens Auditorium,Ames,IA,US,Public,1.0,2019-05-08,7.6,2019-05-08,2019-05-08
+The Roof Garden,Arnolds Park,IA,US,Public,1.0,2021-08-10,5.3,2021-08-10,2021-08-10
+McGrath Amphitheatre,Cedar Rapids,IA,US,Public,2.0,2024-07-12,2.4,2016-08-12,"2016-08-12, 2024-07-12"
+Surf Ballroom,Clear Lake,IA,US,Public,1.0,2021-08-16,5.3,2021-08-16,2021-08-16
+Harrah's Stir Cove,Council Bluffs,IA,US,Public,1.0,2024-07-13,2.4,2024-07-13,2024-07-13
+Adler Theatre,Davenport,IA,US,Public,1.0,2017-07-13,9.4,2017-07-13,2017-07-13
+Rhythm City Casino Resort,Davenport,IA,US,Public,1.0,2021-08-15,5.3,2021-08-15,2021-08-15
+Des Moines Civic Center,Des Moines,IA,US,Public,2.0,2022-12-15,4,2016-05-15,"2016-05-15, 2022-12-15"
+Iowa State Fair,Des Moines,IA,US,Public,1.0,2021-08-17,5.3,2021-08-17,2021-08-17
+Delaware County Fair,Manchester,IA,US,Public,1.0,2017-07-14,9.4,2017-07-14,2017-07-14
+Bridge View Center,Ottumwa,IA,US,Public,1.0,2021-12-14,5,2021-12-14,2021-12-14
+Orpheum Theatre,Sioux City,IA,US,Public,1.0,2019-05-09,7.6,2019-05-09,2019-05-09
+Morrison Center for the Performing Arts,Boise,ID,US,Public,1.0,2023-08-31,3.3,2023-08-31,2023-08-31
+Revolution Concert House,Garden City,ID,US,Private/Corporate,1.0,2024-10-04,2.2,2024-10-04,2024-10-04
+Western Idaho Fair (ICCU Grandstand),Garden City,ID,US,Public,1.0,2024-08-22,2.3,2024-08-22,2024-08-22
+Mountain America Center,Idaho Falls,ID,US,Public,1.0,2023-09-01,3.3,2023-09-01,2023-09-01
+Argyros Performing Arts Center,Ketchum,ID,US,Public,1.0,2024-08-19,2.3,2024-08-19,2024-08-19
+Ford Idaho Center,Nampa,ID,US,Public,1.0,2017-07-09,9.4,2017-07-09,2017-07-09
+Portneuf Health Trust Amphitheatre,Pocatello,ID,US,Public,1.0,2015-08-31,11.3,2015-08-31,2015-08-31
+Festival at Sandpoint,Sandpoint,ID,US,Public,1.0,2022-08-04,4.4,2022-08-04,2022-08-04
+RiverEdge Park,Aurora,IL,US,Public,1.0,2016-08-05,10.3,2016-08-05,2016-08-05
+Walker's Bluff Casino Resort,Carterville,IL,US,Public,1.0,2025-09-26,1.2,2025-09-26,2025-09-26
+Chicago Theatre,Chicago,IL,US,Public,1.0,2022-12-18,4,2022-12-18,2022-12-18
+McCormick Place,Chicago,IL,US,Private/Corporate,1.0,2017-07-01,9.4,2017-07-01,2017-07-01
+Montrose Beach,Chicago,IL,US,Public,1.0,2015-06-26,11.5,2015-06-26,2015-06-26
+Riot Fest,Chicago,IL,US,Public,1.0,2025-09-20,1.2,2025-09-20,2025-09-20
+Devon Lakeshore Amphitheater,Decatur,IL,US,Public,1.0,2023-08-17,3.3,2023-08-17,2023-08-17
+Effingham Performance Center,Effingham,IL,US,Public,1.0,2021-12-15,5,2021-12-15,2021-12-15
+Rotary Green,Elk Grove Village,IL,US,Public,2.0,2024-07-04,2.4,2021-07-27,"2021-07-27, 2024-07-04"
+Ravinia Festival,Highland Park,IL,US,Public,6.0,2024-07-07,2.4,2017-07-02,"2017-07-02, 2019-08-03, 2019-08-04, 2021-08-21, 2021-08-22, 2024-07-07"
+Marion Cultural & Civic Center,Marion,IL,US,Public,1.0,2023-11-05,3.1,2023-11-05,2023-11-05
+iWireless Center,Moline,IL,US,Public,1.0,2015-07-29,11.4,2015-07-29,2015-07-29
+Braden Auditorium (Illinois State Univ.),Normal,IL,US,Public,1.0,2017-10-24,9.1,2017-10-24,2017-10-24
+Peoria Civic Center,Peoria,IL,US,Public,1.0,2016-05-13,10.6,2016-05-13,2016-05-13
+Scottish Rite Theatre,Peoria,IL,US,Public,1.0,2021-11-05,5.1,2021-11-05,2021-11-05
+Coronado Performing Arts Center,Rockford,IL,US,Public,3.0,2022-08-12,4.3,2016-05-12,"2016-05-12, 2020-03-01, 2022-08-12"
+Genesee Theatre,Waukegan,IL,US,Public,1.0,2023-06-02,3.5,2023-06-02,2023-06-02
+Victory Theatre,Evansville,IN,US,Public,1.0,2015-10-15,11.2,2015-10-15,2015-10-15
+Conner Prairie (Symphony on the Prairie),Fishers,IN,US,Public,2.0,2017-08-05,9.3,2017-08-04,"2017-08-04, 2017-08-05"
+Foellinger Theatre,Fort Wayne,IN,US,Public,3.0,2021-07-25,5.4,2015-08-02,"2015-08-02, 2017-08-03, 2021-07-25"
+Everwise Amphitheater at White River State Park,Indianapolis,IN,US,Public,1.0,2024-07-06,2.4,2024-07-06,2024-07-06
+Farm Bureau Insurance Lawn at White River State Park,Indianapolis,IN,US,Public,2.0,2016-08-19,10.3,2015-08-05,"2015-08-05, 2016-08-19"
+Indiana State Fair,Indianapolis,IN,US,Public,1.0,2021-08-20,5.3,2021-08-20,2021-08-20
+Murat Theatre at Old National Centre,Indianapolis,IN,US,Public,1.0,2022-12-13,4,2022-12-13,2022-12-13
+Loeb Stadium,Lafayette,IN,US,Public,1.0,2025-09-18,1.2,2025-09-18,2025-09-18
+Brown County Music Center,Nashville,IN,US,Public,2.0,2021-12-19,5,2020-02-29,"2020-02-29, 2021-12-19"
+Blue Gate Performing Arts Center,Shipshewana,IN,US,Public,1.0,2025-09-19,1.2,2025-09-19,2025-09-19
+The Mill Amphitheater,Terre Haute,IN,US,Public,1.0,2023-06-04,3.5,2023-06-04,2023-06-04
+Honeywell Center,Wabash,IN,US,Public,2.0,2021-12-18,5,2018-05-10,"2018-05-10, 2021-12-18"
+Alcove Springs Park,Blue Rapids,KS,US,Public,1.0,2021-07-31,5.4,2021-07-31,2021-07-31
+United Wireless Arena,Dodge City,KS,US,Public,2.0,2023-09-29,3.2,2016-05-18,"2016-05-18, 2023-09-29"
+Lied Center of Kansas,Lawrence,KS,US,Public,2.0,2022-09-26,4.2,2017-04-19,"2017-04-19, 2022-09-26"
+McCain Auditorium,Manhattan,KS,US,Public,1.0,2016-05-16,10.6,2016-05-16,2016-05-16
+Stiefel Theatre,Salina,KS,US,Public,1.0,2019-05-03,7.6,2019-05-03,2019-05-03
+Tony's Pizza Events Center,Salina,KS,US,Public,1.0,2017-04-25,9.6,2017-04-25,2017-04-25
+Topeka Performing Arts Center,Topeka,KS,US,Public,1.0,2019-05-07,7.6,2019-05-07,2019-05-07
+INTRUST Bank Arena,Wichita,KS,US,Public,1.0,2022-09-25,4.2,2022-09-25,2022-09-25
+The Cotillion,Wichita,KS,US,Public,1.0,2024-07-17,2.4,2024-07-17,2024-07-17
+Paramount Arts Center,Ashland,KY,US,Public,1.0,2023-11-07,3.1,2023-11-07,2023-11-07
+Beaver Dam Amphitheater,Beaver Dam,KY,US,Public,2.0,2023-08-12,3.3,2021-07-17,"2021-07-17, 2023-08-12"
+Southern Kentucky Performing Arts Center (SKyPAC),Bowling Green,KY,US,Public,1.0,2015-07-23,11.4,2015-07-23,2015-07-23
+CommonSpirit Health Stage,Lexington,KY,US,Public,1.0,2025-09-17,1.2,2025-09-17,2025-09-17
+Bourbon & Beyond Festival,Louisville,KY,US,Public,1.0,2024-09-22,2.2,2024-09-22,2024-09-22
+Kentucky Center for the Performing Arts,Louisville,KY,US,Public,1.0,2018-05-13,8.6,2018-05-13,2018-05-13
+The Louisville Palace,Louisville,KY,US,Public,3.0,2022-12-11,4,2015-10-17,"2015-10-17, 2020-02-07, 2022-12-11"
+Renfro Valley New Barn Theater,Mount Vernon,KY,US,Public,1.0,2025-02-21,1.8,2025-02-21,2025-02-21
+Carson Center,Paducah,KY,US,Public,1.0,2017-10-29,9.1,2017-10-29,2017-10-29
+EKU Center for the Arts,Richmond,KY,US,Public,3.0,2020-02-27,6.8,2015-10-16,"2015-10-16, 2017-10-30, 2020-02-27"
+Raising Cane's River Center,Baton Rouge,LA,US,Public,2.0,2022-10-05,4.2,2016-03-03,"2016-03-03, 2022-10-05"
+Riverdome at Horseshoe Casino & Hotel,Bossier City,LA,US,Public,1.0,2015-03-20,11.7,2015-03-20,2015-03-20
+Cypress Bayou Casino,Charenton,LA,US,Public,1.0,2015-05-24,11.6,2015-05-24,2015-05-24
+Gretna Fest,Gretna,LA,US,Public,1.0,2022-10-09,4.2,2022-10-09,2022-10-09
+Golden Nugget Lake Charles,Lake Charles,LA,US,Public,3.0,2021-10-30,5.1,2017-10-14,"2017-10-14, 2021-10-29, 2021-10-30"
+Ernest N. Morial Convention Center,New Orleans,LA,US,Private/Corporate,1.0,2023-02-19,3.8,2023-02-19,2023-02-19
+New Orleans Jazz & Heritage Festival,New Orleans,LA,US,Public,1.0,2024-04-25,2.6,2024-04-25,2024-04-25
+Agganis Arena,Boston,MA,US,Public,1.0,2016-11-07,10.1,2016-11-07,2016-11-07
+Blue Hills Bank Pavilion,Boston,MA,US,Public,1.0,2015-07-12,11.4,2015-07-12,2015-07-12
+Wilbur Theatre,Boston,MA,US,Public,1.0,2016-07-09,10.4,2016-07-09,2016-07-09
+South Shore Music Circus,Cohasset,MA,US,Public,5.0,2024-08-09,2.3,2015-08-14,"2015-08-14, 2017-08-11, 2022-08-24, 2023-08-03, 2024-08-09"
+Mahaiwe Performing Arts Center,Great Barrington,MA,US,Public,1.0,2017-08-15,9.3,2017-08-15,2017-08-15
+Cape Cod Melody Tent,Hyannis,MA,US,Public,6.0,2025-06-28,1.5,2015-08-15,"2015-08-15, 2017-08-13, 2022-08-23, 2023-08-01, 2024-08-10, 2025-06-28"
+Craigville Beach,Hyannis Port,MA,US,Private/Corporate,1.0,2016-06-04,10.5,2016-06-04,2016-06-04
+Lowell Memorial Auditorium,Lowell,MA,US,Public,1.0,2025-06-10,1.5,2025-06-10,2025-06-10
+Lynn Memorial Auditorium,Lynn,MA,US,Public,1.0,2023-11-17,3.1,2023-11-17,2023-11-17
+Chevalier Theatre,Medford,MA,US,Public,2.0,2026-05-31,0.5,2022-11-27,"2022-11-27, 2026-05-31"
+Jetties Beach,Nantucket,MA,US,Public,1.0,2017-08-12,9.3,2017-08-12,2017-08-12
+Zeiterion Performing Arts Center,New Bedford,MA,US,Public,1.0,2022-04-03,4.7,2022-04-03,2022-04-03
+Indian Ranch,Webster,MA,US,Public,3.0,2024-08-11,2.3,2015-08-16,"2015-08-16, 2016-07-10, 2024-08-11"
+The Big E (Eastern States Exposition),West Springfield,MA,US,Public,1.0,2026-09-24,0.2,2026-09-24,2026-09-24
+Modell Performing Arts Center at the Lyric,Baltimore,MD,US,Public,1.0,2016-02-17,10.8,2016-02-17,2016-02-17
+Pier Six Pavilion,Baltimore,MD,US,Public,1.0,2026-06-06,0.5,2026-06-06,2026-06-06
+The Great Frederick Fair,Frederick,MD,US,Public,1.0,2024-09-19,2.2,2024-09-19,2024-09-19
+The Maryland Theatre,Hagerstown,MD,US,Public,2.0,2017-11-17,9.1,2016-02-18,"2016-02-18, 2017-11-17"
+Live! Casino & Hotel Maryland,Hanover,MD,US,Public,2.0,2023-11-10,3.1,2015-08-20,"2015-08-20, 2023-11-10"
+Gaylord National Resort,National Harbor,MD,US,Private/Corporate,1.0,2017-01-19,9.9,2017-01-19,2017-01-19
+Ocean City Inlet Beach,Ocean City,MD,US,Public,1.0,2024-09-28,2.2,2024-09-28,2024-09-28
+Ocean City Performing Arts Center,Ocean City,MD,US,Public,1.0,2017-08-23,9.3,2017-08-23,2017-08-23
+Calvert Marine Museum (Waterside Concert Series),Solomons,MD,US,Public,1.0,2022-08-20,4.3,2022-08-20,2022-08-20
+Maine State Pier,Portland,ME,US,Public,2.0,2016-07-07,10.4,2015-08-13,"2015-08-13, 2016-07-07"
+Merrill Auditorium,Portland,ME,US,Public,1.0,2022-04-01,4.7,2022-04-01,2022-04-01
+Snow Pond Center for the Arts,Sidney,ME,US,Public,1.0,2024-08-02,2.4,2024-08-02,2024-08-02
+FireKeepers Casino,Battle Creek,MI,US,Public,1.0,2020-02-28,6.8,2020-02-28,2020-02-28
+The Mendel Center (Lake Michigan College),Benton Harbor,MI,US,Public,1.0,2017-10-25,9.1,2017-10-25,2017-10-25
+North American International Auto Show,Detroit,MI,US,Private/Corporate,1.0,2017-01-13,9.9,2017-01-13,2017-01-13
+Frederik Meijer Gardens Amphitheater,Grand Rapids,MI,US,Public,7.0,2023-08-21,3.3,2015-07-31,"2015-07-31, 2016-08-21, 2017-07-26, 2019-08-01, 2021-07-26, 2022-08-15, 2023-08-21"
+Tulip Time Festival,Holland,MI,US,Public,1.0,2018-05-11,8.6,2018-05-11,2018-05-11
+Kresge Auditorium (Interlochen Center for the Arts),Interlochen,MI,US,Public,2.0,2023-08-19,3.3,2015-07-30,"2015-07-30, 2023-08-19"
+Jackson County Fair,Jackson,MI,US,Public,1.0,2015-08-10,11.3,2015-08-10,2015-08-10
+Little River Casino Resort,Manistee,MI,US,Public,2.0,2025-05-24,1.5,2022-08-13,"2022-08-13, 2025-05-24"
+Soaring Eagle Casino & Resort,Mount Pleasant,MI,US,Public,1.0,2021-12-17,5,2021-12-17,2021-12-17
+Four Winds Casino New Buffalo,New Buffalo,MI,US,Public,4.0,2023-08-18,3.3,2017-06-30,"2017-06-30, 2019-08-02, 2021-07-24, 2023-08-18"
+Meadow Brook Amphitheatre,Rochester Hills,MI,US,Public,4.0,2025-05-25,1.5,2022-08-14,"2022-08-14, 2023-08-20, 2024-07-05, 2025-05-25"
+FirstMerit Bank Event Park,Saginaw,MI,US,Public,1.0,2016-07-22,10.4,2016-07-22,2016-07-22
+Freedom Hill Amphitheatre,Sterling Heights,MI,US,Public,3.0,2017-07-27,9.4,2015-08-09,"2015-08-09, 2016-08-20, 2017-07-27"
+Black Bear Casino Resort,Carlton,MN,US,Public,2.0,2025-05-17,1.6,2019-05-31,"2019-05-31, 2025-05-17"
+AMSOIL Arena (DECC),Duluth,MN,US,Public,1.0,2016-08-06,10.3,2016-08-06,2016-08-06
+Shooting Star Casino,Mahnomen,MN,US,Public,3.0,2025-05-16,1.6,2019-05-10,"2019-05-10, 2022-05-06, 2025-05-16"
+Verizon Center,Mankato,MN,US,Public,1.0,2017-04-27,9.6,2017-04-27,2017-04-27
+Vetter Stone Amphitheater,Mankato,MN,US,Public,2.0,2024-07-09,2.4,2021-08-12,"2021-08-12, 2024-07-09"
+Minneapolis Convention Center,Minneapolis,MN,US,Private/Corporate,1.0,2019-05-11,7.6,2019-05-11,2019-05-11
+State Theatre,Minneapolis,MN,US,Public,1.0,2016-08-07,10.3,2016-08-07,2016-08-07
+Mystic Lake Casino,Prior Lake,MN,US,Public,1.0,2015-07-04,11.4,2015-07-04,2015-07-04
+Canterbury Park,Shakopee,MN,US,Public,1.0,2025-05-22,1.6,2025-05-22,2025-05-22
+Minnesota Country Club Fest,St. Paul,MN,US,Public,1.0,2026-07-10,0.4,2026-07-10,2026-07-10
+Minnesota State Fair,St. Paul,MN,US,Public,1.0,2022-08-29,4.3,2022-08-29,2022-08-29
+The Ledge Amphitheater,Waite Park,MN,US,Public,2.0,2024-07-10,2.4,2021-08-11,"2021-08-11, 2024-07-10"
+Treasure Island Resort & Casino,Welch,MN,US,Public,3.0,2022-12-16,4,2019-11-15,"2019-11-15, 2021-12-29, 2022-12-16"
+Ozarks Amphitheater,Camdenton,MO,US,Public,2.0,2024-07-16,2.4,2021-07-30,"2021-07-30, 2024-07-16"
+Show Me Center,Cape Girardeau,MO,US,Public,1.0,2017-04-22,9.6,2017-04-22,2017-04-22
+Chesterfield Amphitheater,Chesterfield,MO,US,Public,1.0,2025-09-21,1.2,2025-09-21,2025-09-21
+The Factory,Chesterfield,MO,US,Public,1.0,2021-08-19,5.3,2021-08-19,2021-08-19
+Jesse Auditorium (Univ. of Missouri),Columbia,MO,US,Public,1.0,2017-10-23,9.1,2017-10-23,2017-10-23
+Arvest Bank Theatre at The Midland,Kansas City,MO,US,Public,2.0,2017-10-22,9.1,2016-05-14,"2016-05-14, 2017-10-22"
+Kauffman Center for the Performing Arts,Kansas City,MO,US,Public,1.0,2022-02-09,4.8,2022-02-09,2022-02-09
+Uptown Theater,Kansas City,MO,US,Public,1.0,2024-07-14,2.4,2024-07-14,2024-07-14
+Missouri State Fair,Sedalia,MO,US,Public,1.0,2021-08-18,5.3,2021-08-18,2021-08-18
+O'Reilly Family Event Center,Springfield,MO,US,Public,2.0,2023-11-04,3.1,2017-04-21,"2017-04-21, 2023-11-04"
+Ozark Empire Fairgrounds,Springfield,MO,US,Public,1.0,2020-07-30,6.4,2020-07-30,2020-07-30
+Shrine Mosque,Springfield,MO,US,Public,1.0,2018-03-10,8.8,2018-03-10,2018-03-10
+The Family Arena,St. Charles,MO,US,Public,1.0,2017-04-23,9.6,2017-04-23,2017-04-23
+Missouri Theatre,St. Joseph,MO,US,Public,1.0,2018-03-09,8.8,2018-03-09,2018-03-09
+The Fabulous Fox Theatre,St. Louis,MO,US,Public,1.0,2022-12-14,4,2022-12-14,2022-12-14
+Beau Rivage Resort & Casino,Biloxi,MS,US,Public,14.0,2024-10-12,2.2,2015-10-09,"2015-10-09, 2015-10-10, 2016-10-07, 2016-10-08, 2017-10-06, 2017-10-07, 2021-10-07, 2021-10-08, 2022-10-06, 2022-10-07, 2023-10-06, 2023-10-07, 2024-10-11, 2024-10-12"
+Brandon Amphitheater,Brandon,MS,US,Public,1.0,2021-10-06,5.2,2021-10-06,2021-10-06
+MSU Riley Center,Meridian,MS,US,Public,2.0,2023-05-16,3.6,2015-05-22,"2015-05-22, 2023-05-16"
+Ford Center for the Performing Arts,Oxford,MS,US,Public,1.0,2021-12-11,5,2021-12-11,2021-12-11
+Gold Strike Casino Resort,Robinsonville,MS,US,Public,1.0,2019-04-06,7.7,2019-04-06,2019-04-06
+Horseshoe Casino Tunica,Robinsonville,MS,US,Public,1.0,2015-03-21,11.7,2015-03-21,2015-03-21
+Heindl Center for the Performing Arts,Senatobia,MS,US,Public,1.0,2025-02-22,1.8,2025-02-22,2025-02-22
+Alberta Bair Theater,Billings,MT,US,Public,1.0,2015-10-02,11.2,2015-10-02,2015-10-02
+KettleHouse Amphitheater,Bonner,MT,US,Public,1.0,2025-10-05,1.2,2025-10-05,2025-10-05
+Four Seasons Arena (Montana ExpoPark),Great Falls,MT,US,Public,1.0,2022-07-31,4.4,2022-07-31,2022-07-31
+Northwest Montana Fair,Kalispell,MT,US,Public,1.0,2024-08-13,2.3,2024-08-13,2024-08-13
+Biltmore Estate,Asheville,NC,US,Public,2.0,2019-07-25,7.4,2017-07-30,"2017-07-30, 2019-07-25"
+Salvage Station,Asheville,NC,US,Public,1.0,2024-06-16,2.5,2024-06-16,2024-06-16
+George M. Holmes Convocation Center (App State),Boone,NC,US,Public,1.0,2015-07-18,11.4,2015-07-18,2015-07-18
+Koka Booth Amphitheatre,Cary,NC,US,Public,1.0,2021-09-29,5.2,2021-09-29,2021-09-29
+Belk Theater,Charlotte,NC,US,Public,1.0,2023-05-22,3.6,2023-05-22,2023-05-22
+Lovin' Life Music Fest,Charlotte,NC,US,Public,1.0,2024-05-05,2.6,2024-05-05,2024-05-05
+Ovens Auditorium,Charlotte,NC,US,Public,1.0,2016-02-20,10.8,2016-02-20,2016-02-20
+Sandra Levine Theatre (Queens University),Charlotte,NC,US,Public,1.0,2024-09-24,2.2,2024-09-24,2024-09-24
+The Amp Ballantyne,Charlotte,NC,US,Public,1.0,2025-06-07,1.5,2025-06-07,2025-06-07
+Harrah's Cherokee Casino Resort,Cherokee,NC,US,Public,1.0,2025-06-06,1.5,2025-06-06,2025-06-06
+Durham Performing Arts Center,Durham,NC,US,Public,3.0,2025-06-05,1.5,2017-01-22,"2017-01-22, 2023-05-23, 2025-06-05"
+Crown Complex,Fayetteville,NC,US,Public,2.0,2023-11-09,3.1,2017-01-30,"2017-01-30, 2023-11-09"
+Smoky Mountain Center for the Performing Arts,Franklin,NC,US,Public,1.0,2017-04-06,9.7,2017-04-06,2017-04-06
+Steven Tanger Center for the Performing Arts,Greensboro,NC,US,Public,2.0,2024-06-19,2.5,2022-02-03,"2022-02-03, 2024-06-19"
+Qubein Arena (High Point University),High Point,NC,US,Public,1.0,2026-09-26,0.2,2026-09-26,2026-09-26
+Roanoke Island Festival Park,Manteo,NC,US,Public,1.0,2024-06-15,2.5,2024-06-15,2024-06-15
+Soundside Park,Surf City,NC,US,Public,1.0,2025-11-07,1.1,2025-11-07,2025-11-07
+Scheels Arena,Fargo,ND,US,Public,1.0,2017-04-28,9.6,2017-04-28,2017-04-28
+Chester Fritz Auditorium,Grand Forks,ND,US,Public,1.0,2018-06-05,8.5,2018-06-05,2018-06-05
+Norsk Høstfest,Minot,ND,US,Public,1.0,2015-10-03,11.2,2015-10-03,2015-10-03
+4 Bears Casino & Lodge,New Town,ND,US,Public,1.0,2019-11-16,7.1,2019-11-16,2019-11-16
+Heartland Events Center,Grand Island,NE,US,Public,1.0,2021-08-01,5.4,2021-08-01,2021-08-01
+Viaero Center,Kearney,NE,US,Public,1.0,2019-05-02,7.6,2019-05-02,2019-05-02
+Pinewood Bowl Theater,Lincoln,NE,US,Public,2.0,2020-08-02,6.4,2016-08-11,"2016-08-11, 2020-08-02"
+Baxter Arena,Omaha,NE,US,Public,1.0,2017-04-26,9.6,2017-04-26,2017-04-26
+Holland Performing Arts Center,Omaha,NE,US,Public,3.0,2018-06-03,8.5,2018-06-01,"2018-06-01, 2018-06-02, 2018-06-03"
+Capitol Center for the Arts,Concord,NH,US,Public,1.0,2016-11-05,10.1,2016-11-05,2016-11-05
+Bank of NH Pavilion,Gilford,NH,US,Public,1.0,2024-05-26,2.5,2024-05-26,2024-05-26
+Hampton Beach Casino Ballroom,Hampton Beach,NH,US,Public,6.0,2026-06-03,0.5,2015-07-10,"2015-07-10, 2016-07-08, 2017-08-10, 2022-04-02, 2023-08-02, 2026-06-03"
+The Colonial Theatre,Keene,NH,US,Public,1.0,2017-03-28,9.7,2017-03-28,2017-03-28
+Sea.Hear.Now Festival,Asbury Park,NJ,US,Public,1.0,2023-09-17,3.2,2023-09-17,2023-09-17
+Borgata,Atlantic City,NJ,US,Public,2.0,2022-05-07,4.6,2015-04-18,"2015-04-18, 2022-05-07"
+Circus Maximus Theater (Caesars),Atlantic City,NJ,US,Public,1.0,2023-09-15,3.2,2023-09-15,2023-09-15
+Hard Rock Live at Etess Arena (Hard Rock Atlantic City),Atlantic City,NJ,US,Public,3.0,2026-05-29,0.5,2019-07-27,"2019-07-27, 2022-12-03, 2026-05-29"
+Ovation Hall at Ocean Casino Resort,Atlantic City,NJ,US,Public,1.0,2021-09-25,5.2,2021-09-25,2021-09-25
+Scottish Rite Auditorium,Collingswood,NJ,US,Public,2.0,2018-03-20,8.7,2016-02-13,"2016-02-13, 2018-03-20"
+Bergen Performing Arts Center (bergenPAC),Englewood,NJ,US,Public,3.0,2024-09-29,2.2,2017-03-29,"2017-03-29, 2023-11-13, 2024-09-29"
+PNC Bank Arts Center,Holmdel,NJ,US,Public,2.0,2025-06-14,1.5,2024-06-01,"2024-06-01, 2025-06-14"
+The Wellmont Theater,Montclair,NJ,US,Public,1.0,2015-04-19,11.6,2015-04-19,2015-04-19
+Mayo Performing Arts Center,Morristown,NJ,US,Public,4.0,2023-11-11,3.1,2016-02-10,"2016-02-10, 2017-11-15, 2022-04-04, 2023-11-11"
+State Theatre New Jersey,New Brunswick,NJ,US,Public,3.0,2026-05-30,0.5,2017-03-31,"2017-03-31, 2023-07-29, 2026-05-30"
+Ocean City Music Pier,Ocean City,NJ,US,Public,12.0,2025-06-24,1.5,2015-08-24,"2015-08-24, 2015-08-25, 2016-07-11, 2016-07-12, 2017-08-21, 2017-08-22, 2018-08-20, 2018-08-21, 2024-08-05, 2024-08-06, 2025-06-23, 2025-06-24"
+Great Auditorium,Ocean Grove,NJ,US,Public,3.0,2017-08-19,9.3,2015-08-22,"2015-08-22, 2016-07-16, 2017-08-19"
+Princeton University reunion,Princeton,NJ,US,Private/Corporate,1.0,2016-05-27,10.5,2016-05-27,2016-05-27
+QuickChek NJ Festival of Ballooning,Readington,NJ,US,Public,1.0,2019-07-28,7.4,2019-07-28,2019-07-28
+Count Basie Center for the Arts,Red Bank,NJ,US,Public,3.0,2022-04-05,4.7,2016-02-11,"2016-02-11, 2018-03-21, 2022-04-05"
+Wildwood Beach,Wildwood,NJ,US,Public,1.0,2024-06-22,2.5,2024-06-22,2024-06-22
+Wildwoods Convention Center,Wildwood,NJ,US,Public,1.0,2022-08-27,4.3,2022-08-27,2022-08-27
+Isleta Resort & Casino,Albuquerque,NM,US,Public,1.0,2023-09-23,3.2,2023-09-23,2023-09-23
+Popejoy Hall,Albuquerque,NM,US,Public,2.0,2019-03-24,7.7,2015-11-04,"2015-11-04, 2019-03-24"
+Route 66 Casino Hotel,Albuquerque,NM,US,Public,1.0,2026-02-21,0.8,2026-02-21,2026-02-21
+Crystal Bay Club Casino,Crystal Bay,NV,US,Public,1.0,2023-07-23,3.4,2023-07-23,2023-07-23
+Sunset Station Hotel & Casino,Henderson,NV,US,Public,1.0,2023-10-14,3.2,2023-10-14,2023-10-14
+Bellagio,Las Vegas,NV,US,Private/Corporate,1.0,2023-01-23,3.9,2023-01-23,2023-01-23
+The Cosmopolitan of Las Vegas,Las Vegas,NV,US,Public,1.0,2016-01-23,10.9,2016-01-23,2016-01-23
+The Smith Center for the Performing Arts,Las Vegas,NV,US,Public,2.0,2017-09-15,9.2,2016-04-30,"2016-04-30, 2017-09-15"
+The Venetian Theatre,Las Vegas,NV,US,Public,6.0,2025-10-04,1.2,2024-09-04,"2024-09-04, 2024-09-06, 2024-09-07, 2025-10-01, 2025-10-03, 2025-10-04"
+Edgewater E Center,Laughlin,NV,US,Public,2.0,2019-11-30,7,2017-09-16,"2017-09-16, 2019-11-30"
+Harrah's Laughlin,Laughlin,NV,US,Public,1.0,2024-04-27,2.6,2024-04-27,2024-04-27
+The Cannery Casino,North Las Vegas,NV,US,Public,1.0,2015-09-19,11.2,2015-09-19,2015-09-19
+Montreux Golf & Country Club,Reno,NV,US,Private/Corporate,1.0,2022-06-05,4.5,2022-06-05,2022-06-05
+Peppermill Resort Casino,Reno,NV,US,Public,1.0,2020-02-05,6.8,2020-02-05,2020-02-05
+Silver Legacy Resort Casino,Reno,NV,US,Public,3.0,2023-07-08,3.4,2020-03-07,"2020-03-07, 2022-02-19, 2023-07-08"
+MontBleu Casino Resort,Stateline,NV,US,Public,1.0,2015-03-27,11.7,2015-03-27,2015-03-27
+South Shore Room at Harrah's Lake Tahoe,Stateline,NV,US,Public,1.0,2022-02-20,4.8,2022-02-20,2022-02-20
+Palace Theatre,Albany,NY,US,Public,1.0,2025-06-27,1.5,2025-06-27,2025-06-27
+Bethel Woods Center for the Arts,Bethel,NY,US,Public,2.0,2022-08-25,4.3,2016-07-15,"2016-07-15, 2022-08-25"
+Ford Amphitheater at Coney Island Boardwalk,Brooklyn,NY,US,Public,1.0,2016-07-04,10.4,2016-07-04,2016-07-04
+Kings Theatre,Brooklyn,NY,US,Public,1.0,2016-02-09,10.8,2016-02-09,2016-02-09
+Shea's Performing Arts Center,Buffalo,NY,US,Public,1.0,2022-12-09,4,2022-12-09,2022-12-09
+CMAC,Canandaigua,NY,US,Public,1.0,2025-07-06,1.4,2025-07-06,2025-07-06
+Chautauqua Institution Amphitheater,Chautauqua,NY,US,Public,4.0,2024-06-28,2.5,2015-08-07,"2015-08-07, 2017-08-26, 2022-08-26, 2024-06-28"
+Guild Hall (John Drew Theater),East Hampton,NY,US,Public,1.0,2015-07-03,11.4,2015-07-03,2015-07-03
+Point of the Bluff Vineyards,Hammondsport,NY,US,Public,1.0,2024-05-27,2.5,2024-05-27,2024-05-27
+The Paramount,Huntington,NY,US,Public,5.0,2024-12-01,2,2021-08-26,"2021-08-26, 2022-04-08, 2022-12-06, 2023-11-12, 2024-12-01"
+Ulster Performing Arts Center (UPAC),Kingston,NY,US,Public,1.0,2018-03-18,8.7,2018-03-18,2018-03-18
+Beacon Theatre,New York,NY,US,Public,1.0,2017-08-17,9.3,2017-08-17,2017-08-17
+Carnegie Hall,New York,NY,US,Public,1.0,2022-12-05,4,2022-12-05,2022-12-05
+Cipriani Wall Street,New York,NY,US,Private/Corporate,2.0,2024-12-03,2,2023-11-14,"2023-11-14, 2024-12-03"
+Edison Ballroom,New York,NY,US,Private/Corporate,1.0,2019-12-29,7,2019-12-29,2019-12-29
+New York Marriott Marquis,New York,NY,US,Private/Corporate,1.0,2025-06-12,1.5,2025-06-12,2025-06-12
+The Town Hall,New York,NY,US,Public,1.0,2025-06-13,1.5,2025-06-13,2025-06-13
+Ulysses',New York,NY,US,Private/Corporate,1.0,2022-04-07,4.7,2022-04-07,2022-04-07
+Waldorf Astoria,New York,NY,US,Private/Corporate,2.0,2016-10-21,10.1,2015-10-06,"2015-10-06, 2016-10-21"
+Riviera Theatre,North Tonawanda,NY,US,Public,1.0,2017-11-19,9.1,2017-11-19,2017-11-19
+Provident Bank Park,Pomona,NY,US,Public,1.0,2015-08-11,11.3,2015-08-11,2015-08-11
+The Capitol Theatre,Port Chester,NY,US,Public,2.0,2022-04-09,4.7,2019-05-29,"2019-05-29, 2022-04-09"
+Kodak Center,Rochester,NY,US,Public,1.0,2015-10-21,11.1,2015-10-21,2015-10-21
+Seneca Allegany Resort & Casino,Salamanca,NY,US,Public,1.0,2023-08-05,3.4,2023-08-05,2023-08-05
+Saratoga Performing Arts Center (SPAC),Saratoga Springs,NY,US,Public,2.0,2024-05-25,2.5,2022-08-18,"2022-08-18, 2024-05-25"
+Proctors Theatre,Schenectady,NY,US,Public,2.0,2023-11-19,3.1,2017-11-14,"2017-11-14, 2023-11-19"
+St. George Theatre,Staten Island,NY,US,Public,1.0,2024-05-30,2.5,2024-05-30,2024-05-30
+Crouse-Hinds Theater (Mulroy Civic Center),Syracuse,NY,US,Public,1.0,2022-12-07,4,2022-12-07,2022-12-07
+Great New York State Fair,Syracuse,NY,US,Public,2.0,2021-08-28,5.3,2017-08-25,"2017-08-25, 2021-08-28"
+Stanley Theatre,Utica,NY,US,Public,1.0,2024-05-31,2.5,2024-05-31,2024-05-31
+Turning Stone Resort Casino,Verona,NY,US,Public,2.0,2023-08-04,3.4,2015-04-21,"2015-04-21, 2023-08-04"
+Northwell at Jones Beach Theater,Wantagh,NY,US,Public,2.0,2025-07-05,1.4,2024-08-08,"2024-08-08, 2025-07-05"
+NYCB Theatre at Westbury,Westbury,NY,US,Public,5.0,2018-03-17,8.7,2015-04-24,"2015-04-24, 2015-04-25, 2016-02-12, 2017-04-02, 2018-03-17"
+Westhampton Beach Performing Arts Center,Westhampton Beach,NY,US,Public,1.0,2023-07-30,3.4,2023-07-30,2023-07-30
+Westchester County Center,White Plains,NY,US,Public,1.0,2016-07-06,10.4,2016-07-06,2016-07-06
+Akron Civic Theatre,Akron,OH,US,Public,1.0,2017-10-27,9.1,2017-10-27,2017-10-27
+E.J. Thomas Hall,Akron,OH,US,Public,1.0,2022-12-10,4,2022-12-10,2022-12-10
+Hard Rock Casino Cincinnati,Cincinnati,OH,US,Public,1.0,2023-08-11,3.3,2023-08-11,2023-08-11
+PNC Pavilion at Riverbend,Cincinnati,OH,US,Public,4.0,2026-10-10,0.2,2015-08-04,"2015-08-04, 2016-08-17, 2022-08-16, 2026-10-10"
+Taft Theatre,Cincinnati,OH,US,Public,1.0,2017-10-28,9.1,2017-10-28,2017-10-28
+Cleveland Museum of Art,Cleveland,OH,US,Private/Corporate,1.0,2023-10-10,3.2,2023-10-10,2023-10-10
+Jacobs Pavilion at Nautica,Cleveland,OH,US,Public,2.0,2023-08-09,3.3,2016-08-16,"2016-08-16, 2023-08-09"
+Cain Park,Cleveland Heights,OH,US,Public,1.0,2015-08-01,11.4,2015-08-01,2015-08-01
+Columbus Bicentennial Pavilion,Columbus,OH,US,Public,1.0,2022-05-26,4.5,2022-05-26,2022-05-26
+Nationwide Children's Hospital Conference Center,Columbus,OH,US,Private/Corporate,1.0,2024-05-16,2.6,2024-05-16,2024-05-16
+Ohio Theatre,Columbus,OH,US,Public,1.0,2018-05-12,8.6,2018-05-12,2018-05-12
+Rose Music Center at The Heights,Huber Heights,OH,US,Public,4.0,2021-07-18,5.4,2015-08-06,"2015-08-06, 2016-08-18, 2017-07-28, 2021-07-18"
+Hudson Country Club,Hudson,OH,US,Private/Corporate,1.0,2017-07-11,9.4,2017-07-11,2017-07-11
+Fraze Pavilion,Kettering,OH,US,Public,2.0,2025-09-16,1.2,2024-07-01,"2024-07-01, 2025-09-16"
+Fairfield County Fairgrounds,Lancaster,OH,US,Public,1.0,2017-07-29,9.4,2017-07-29,2017-07-29
+Veterans Memorial Civic Center,Lima,OH,US,Public,1.0,2015-10-18,11.1,2015-10-18,2015-10-18
+All Ohio Balloon Fest,Marysville,OH,US,Public,1.0,2023-08-10,3.3,2023-08-10,2023-08-10
+Centennial Terrace,Sylvania,OH,US,Public,3.0,2023-08-16,3.3,2016-07-21,"2016-07-21, 2021-07-22, 2023-08-16"
+Ritz Theatre,Tiffin,OH,US,Public,1.0,2017-10-26,9.1,2017-10-26,2017-10-26
+Champaign County Fair,Urbana,OH,US,Public,1.0,2021-07-23,5.4,2021-07-23,2021-07-23
+Packard Music Hall,Warren,OH,US,Public,1.0,2015-10-24,11.1,2015-10-24,2015-10-24
+Powers Auditorium,Youngstown,OH,US,Public,1.0,2018-05-09,8.6,2018-05-09,2018-05-09
+Youngstown Foundation Amphitheatre,Youngstown,OH,US,Public,2.0,2024-07-02,2.4,2021-07-20,"2021-07-20, 2024-07-02"
+Secrest Auditorium,Zanesville,OH,US,Public,1.0,2015-10-20,11.1,2015-10-20,2015-10-20
+Hard Rock Hotel & Casino Tulsa,Catoosa,OK,US,Public,1.0,2019-04-05,7.7,2019-04-05,2019-04-05
+Stride Bank Center (Enid Event Center),Enid,OK,US,Public,3.0,2023-09-30,3.2,2016-05-22,"2016-05-22, 2019-05-05, 2023-09-30"
+Apache Casino Hotel,Lawton,OK,US,Public,1.0,2021-10-27,5.1,2021-10-27,2021-10-27
+Muskogee Civic Center,Muskogee,OK,US,Public,1.0,2017-04-20,9.6,2017-04-20,2017-04-20
+Riverwind Casino,Norman,OK,US,Public,1.0,2017-10-21,9.1,2017-10-21,2017-10-21
+Civic Center Music Hall,Oklahoma City,OK,US,Public,3.0,2022-09-24,4.2,2016-05-21,"2016-05-21, 2019-05-04, 2022-09-24"
+Tom & Judy Love Event Center,Oklahoma City,OK,US,Private/Corporate,1.0,2024-01-08,2.9,2024-01-08,2024-01-08
+Downstream Casino Resort,Quapaw,OK,US,Public,2.0,2025-09-27,1.2,2015-07-19,"2015-07-19, 2025-09-27"
+WinStar World Casino and Resort,Thackerville,OK,US,Public,3.0,2026-07-11,0.4,2023-11-03,"2023-11-03, 2025-01-24, 2026-07-11"
+River Spirit Casino Resort,Tulsa,OK,US,Public,7.0,2024-07-20,2.4,2015-07-16,"2015-07-16, 2015-07-17, 2016-05-19, 2016-05-20, 2022-02-10, 2023-09-28, 2024-07-20"
+Hayden Homes Amphitheater,Bend,OR,US,Public,1.0,2024-08-24,2.3,2024-08-24,2024-08-24
+Cuthbert Amphitheater,Eugene,OR,US,Public,1.0,2024-08-25,2.3,2024-08-25,2024-08-25
+Hult Center for the Performing Arts,Eugene,OR,US,Public,1.0,2016-11-14,10.1,2016-11-14,2016-11-14
+Britt Music & Arts Festival,Jacksonville,OR,US,Public,1.0,2021-09-08,5.3,2021-09-08,2021-09-08
+Keller Auditorium,Portland,OR,US,Public,1.0,2016-11-13,10.1,2016-11-13,2016-11-13
+Oregon State Fair,Salem,OR,US,Public,2.0,2023-08-29,3.3,2022-09-03,"2022-09-03, 2023-08-29"
+Jaffa Shrine Center,Altoona,PA,US,Public,1.0,2019-05-26,7.5,2019-05-26,2019-05-26
+Parx Casino,Bensalem,PA,US,Public,1.0,2021-09-24,5.2,2021-09-24,2021-09-24
+Sands Bethlehem Event Center,Bethlehem,PA,US,Public,1.0,2016-07-17,10.4,2016-07-17,2016-07-17
+Wind Creek Event Center,Bethlehem,PA,US,Public,1.0,2022-11-30,4,2022-11-30,2022-11-30
+Bloomsburg Fair,Bloomsburg,PA,US,Public,1.0,2024-09-20,2.2,2024-09-20,2024-09-20
+State Theatre Center for the Arts,Easton,PA,US,Public,3.0,2025-06-01,1.5,2015-04-22,"2015-04-22, 2024-06-27, 2025-06-01"
+Nemacolin,Farmington,PA,US,Private/Corporate,1.0,2023-05-28,3.5,2023-05-28,2023-05-28
+Timber Rock Amphitheater (Nemacolin),Farmington,PA,US,Public,1.0,2025-06-15,1.5,2025-06-15,2025-06-15
+Keswick Theatre,Glenside,PA,US,Public,1.0,2017-04-01,9.7,2017-04-01,2017-04-01
+The Palace Theatre,Greensburg,PA,US,Public,3.0,2023-08-06,3.3,2016-10-02,"2016-10-02, 2021-08-24, 2023-08-06"
+Hershey Theatre,Hershey,PA,US,Public,1.0,2022-04-10,4.7,2022-04-10,2022-04-10
+Kovalchick Convention & Athletic Complex (IUP),Indiana,PA,US,Public,1.0,2017-11-16,9.1,2017-11-16,2017-11-16
+Penn's Peak,Jim Thorpe,PA,US,Public,1.0,2017-08-18,9.3,2017-08-18,2017-08-18
+American Music Theatre,Lancaster,PA,US,Public,7.0,2025-05-31,1.5,2015-08-18,"2015-08-18, 2016-07-18, 2017-03-30, 2022-08-21, 2023-09-16, 2024-06-29, 2025-05-31"
+Newtown Athletic Club,Newtown,PA,US,Private/Corporate,1.0,2026-05-27,0.5,2026-05-27,2026-05-27
+Vie by Cescaphe,Philadelphia,PA,US,Private/Corporate,1.0,2024-10-24,2.1,2024-10-24,2024-10-24
+Benedum Center,Pittsburgh,PA,US,Public,1.0,2022-12-02,4,2022-12-02,2022-12-02
+Heinz Hall,Pittsburgh,PA,US,Public,1.0,2017-11-18,9.1,2017-11-18,2017-11-18
+Stage AE,Pittsburgh,PA,US,Public,1.0,2024-06-30,2.4,2024-06-30,2024-06-30
+Univest Performance Center,Quakertown,PA,US,Public,3.0,2026-09-25,0.2,2021-08-27,"2021-08-27, 2026-06-05, 2026-09-25"
+Santander Performing Arts Center,Reading,PA,US,Public,1.0,2018-03-23,8.7,2018-03-23,2018-03-23
+H. Ric Luhrs Performing Arts Center,Shippensburg,PA,US,Public,2.0,2024-09-26,2.2,2018-03-22,"2018-03-22, 2024-09-26"
+F.M. Kirby Center,Wilkes-Barre,PA,US,Public,3.0,2022-04-12,4.7,2015-10-25,"2015-10-25, 2018-03-24, 2022-04-12"
+Park Theatre,Cranston,RI,US,Public,1.0,2016-02-14,10.8,2016-02-14,2016-02-14
+Bold Point Park,East Providence,RI,US,Public,1.0,2017-08-09,9.3,2017-08-09,2017-08-09
+Twin River Event Center,Lincoln,RI,US,Public,1.0,2015-04-17,11.7,2015-04-17,2015-04-17
+IYRS School of Technology & Trades (gala),Newport,RI,US,Private/Corporate,1.0,2015-07-11,11.4,2015-07-11,2015-07-11
+Providence Performing Arts Center,Providence,RI,US,Public,1.0,2023-11-16,3.1,2023-11-16,2023-11-16
+Charleston Gaillard Center,Charleston,SC,US,Public,1.0,2021-10-03,5.2,2021-10-03,2021-10-03
+Koger Center for the Arts,Columbia,SC,US,Public,1.0,2017-01-29,9.9,2017-01-29,2017-01-29
+Township Auditorium,Columbia,SC,US,Public,1.0,2021-10-01,5.2,2021-10-01,2021-10-01
+Peace Center,Greenville,SC,US,Public,1.0,2022-02-04,4.8,2022-02-04,2022-02-04
+Burroughs & Chapin Pavilion Place,Myrtle Beach,SC,US,Public,1.0,2025-06-08,1.5,2025-06-08,2025-06-08
+Marriott Myrtle Beach Resort & Spa at Grande Dunes,Myrtle Beach,SC,US,Private/Corporate,1.0,2026-05-08,0.6,2026-05-08,2026-05-08
+North Charleston Performing Arts Center,North Charleston,SC,US,Public,1.0,2017-01-27,9.9,2017-01-27,2017-01-27
+Alabama Theatre,North Myrtle Beach,SC,US,Public,2.0,2024-06-20,2.5,2021-10-02,"2021-10-02, 2024-06-20"
+Spartanburg Memorial Auditorium,Spartanburg,SC,US,Public,2.0,2023-11-08,3.1,2017-01-26,"2017-01-26, 2023-11-08"
+The Event Center at Deadwood Mountain Grand,Deadwood,SD,US,Public,1.0,2015-10-04,11.2,2015-10-04,2015-10-04
+Rushmore Plaza Civic Center,Rapid City,SD,US,Public,1.0,2017-07-06,9.4,2017-07-06,2017-07-06
+Sioux Empire Fair,Sioux Falls,SD,US,Public,1.0,2016-08-08,10.3,2016-08-08,2016-08-08
+Washington Pavilion,Sioux Falls,SD,US,Public,1.0,2018-06-06,8.5,2018-06-06,2018-06-06
+Tivoli Theatre,Chattanooga,TN,US,Public,1.0,2017-11-03,9.1,2017-11-03,2017-11-03
+Niswonger Performing Arts Center,Greeneville,TN,US,Public,2.0,2023-05-24,3.6,2015-06-28,"2015-06-28, 2023-05-24"
+Freedom Hall Civic Center,Johnson City,TN,US,Public,1.0,2017-04-04,9.7,2017-04-04,2017-04-04
+Tennessee Theatre,Knoxville,TN,US,Public,2.0,2021-12-08,5,2016-02-21,"2016-02-21, 2021-12-08"
+Graceland,Memphis,TN,US,Public,1.0,2021-12-12,5,2021-12-12,2021-12-12
+Orpheum Theatre,Memphis,TN,US,Public,3.0,2023-10-03,3.2,2017-11-02,"2017-11-02, 2020-02-11, 2023-10-03"
+Country Music Hall of Fame and Museum,Nashville,TN,US,Private/Corporate,1.0,2024-10-28,2.1,2024-10-28,2024-10-28
+Ryman Auditorium,Nashville,TN,US,Public,7.0,2026-10-11,0.2,2015-03-22,"2015-03-22, 2017-01-24, 2020-02-08, 2020-02-09, 2022-02-06, 2024-09-23, 2026-10-11"
+Schermerhorn Symphony Center,Nashville,TN,US,Public,3.0,2023-05-27,3.5,2023-05-25,"2023-05-25, 2023-05-26, 2023-05-27"
+Abilene Civic Center,Abilene,TX,US,Public,1.0,2019-03-21,7.7,2019-03-21,2019-03-21
+Taylor County Expo Center,Abilene,TX,US,Public,1.0,2016-03-06,10.8,2016-03-06,2016-03-06
+Amarillo Civic Center,Amarillo,TX,US,Public,3.0,2022-09-23,4.2,2016-08-27,"2016-08-27, 2019-03-23, 2022-09-23"
+Bass Concert Hall,Austin,TX,US,Public,1.0,2021-10-24,5.1,2021-10-24,2021-10-24
+LBJ Library Lawn,Austin,TX,US,Public,1.0,2025-11-01,1.1,2025-11-01,2025-11-01
+The Long Center,Austin,TX,US,Public,1.0,2016-03-05,10.8,2016-03-05,2016-03-05
+Julie Rogers Theatre,Beaumont,TX,US,Public,1.0,2016-03-04,10.8,2016-03-04,2016-03-04
+Rudder Auditorium (Texas A&M),College Station,TX,US,Public,1.0,2017-10-13,9.2,2017-10-13,2017-10-13
+Selena Auditorium,Corpus Christi,TX,US,Public,2.0,2019-03-29,7.7,2016-08-23,"2016-08-23, 2019-03-29"
+Annette Strauss Square (AT&T Performing Arts Center),Dallas,TX,US,Public,1.0,2021-05-01,5.6,2021-05-01,2021-05-01
+DFW hangar charity event,Dallas,TX,US,Private/Corporate,1.0,2017-11-11,9.1,2017-11-11,2017-11-11
+Majestic Theatre,Dallas,TX,US,Public,2.0,2019-03-20,7.7,2017-10-10,"2017-10-10, 2019-03-20"
+Omni Dallas Hotel,Dallas,TX,US,Private/Corporate,1.0,2025-01-25,1.9,2025-01-25,2025-01-25
+State Fair of Texas,Dallas,TX,US,Public,1.0,2015-10-11,11.2,2015-10-11,2015-10-11
+Abraham Chavez Theatre,El Paso,TX,US,Public,1.0,2016-08-26,10.3,2016-08-26,2016-08-26
+The Grand 1894 Opera House,Galveston,TX,US,Public,2.0,2021-10-23,5.1,2017-10-15,"2017-10-15, 2021-10-23"
+Texas Trust CU Theatre,Grand Prairie,TX,US,Public,3.0,2025-09-28,1.2,2022-10-01,"2022-10-01, 2024-07-21, 2025-09-28"
+Toyota Center (MD Anderson fundraiser),Houston,TX,US,Private/Corporate,1.0,2022-03-24,4.7,2022-03-24,2022-03-24
+S.E. Belcher Jr. Chapel & Performance Center (LeTourneau Univ.),Longview,TX,US,Public,1.0,2017-10-09,9.2,2017-10-09,2017-10-09
+City Bank Coliseum,Lubbock,TX,US,Public,1.0,2016-03-07,10.8,2016-03-07,2016-03-07
+The Buddy Holly Hall,Lubbock,TX,US,Public,1.0,2023-09-24,3.2,2023-09-24,2023-09-24
+McAllen Performing Arts Center,McAllen,TX,US,Public,1.0,2019-03-28,7.7,2019-03-28,2019-03-28
+Resistol Arena,Mesquite,TX,US,Public,1.0,2018-02-24,8.8,2018-02-24,2018-02-24
+Wagner Noël Performing Arts Center,Midland,TX,US,Public,2.0,2019-03-22,7.7,2016-08-25,"2016-08-25, 2019-03-22"
+Ector County Coliseum,Odessa,TX,US,Public,1.0,2023-07-27,3.4,2023-07-27,2023-07-27
+Foster Communications Coliseum,San Angelo,TX,US,Public,1.0,2016-08-24,10.3,2016-08-24,2016-08-24
+Majestic Theatre,San Antonio,TX,US,Public,6.0,2023-09-25,3.2,2015-10-08,"2015-10-08, 2016-10-04, 2017-10-11, 2019-03-19, 2022-10-03, 2023-09-25"
+Tobin Center for the Performing Arts,San Antonio,TX,US,Public,1.0,2021-10-25,5.1,2021-10-25,2021-10-25
+Pecan Grove Park,Sherman,TX,US,Public,1.0,2024-07-03,2.4,2024-07-03,2024-07-03
+Stafford Centre,Stafford,TX,US,Public,1.0,2016-10-05,10.2,2016-10-05,2016-10-05
+Smart Financial Centre,Sugar Land,TX,US,Public,2.0,2022-10-02,4.2,2019-03-30,"2019-03-30, 2022-10-02"
+UT Tyler Cowan Center,Tyler,TX,US,Public,1.0,2015-10-07,11.2,2015-10-07,2015-10-07
+Extraco Events Center,Waco,TX,US,Public,1.0,2019-03-27,7.7,2019-03-27,2019-03-27
+Memorial Auditorium,Wichita Falls,TX,US,Public,1.0,2015-10-13,11.2,2015-10-13,2015-10-13
+Tuacahn Amphitheatre,Ivins,UT,US,Public,5.0,2026-04-03,0.7,2016-04-28,"2016-04-28, 2016-04-29, 2020-11-05, 2020-11-06, 2026-04-03"
+Edward A. Kenley Centennial Amphitheater,Layton,UT,US,Public,2.0,2016-06-24,10.5,2016-06-23,"2016-06-23, 2016-06-24"
+Cache County Fairgrounds,Logan,UT,US,Public,1.0,2023-06-29,3.5,2023-06-29,2023-06-29
+Deer Valley Snow Park Amphitheater,Park City,UT,US,Public,7.0,2025-08-02,1.4,2017-07-08,"2017-07-08, 2021-08-06, 2021-08-07, 2023-07-14, 2023-07-15, 2025-08-01, 2025-08-02"
+Red Butte Garden,Salt Lake City,UT,US,Public,1.0,2024-08-18,2.3,2024-08-18,2024-08-18
+The Meadow Event Park,Doswell,VA,US,Public,1.0,2023-09-14,3.2,2023-09-14,2023-09-14
+Emporia Greensville Performing Arts Center,Emporia,VA,US,Public,1.0,2017-01-21,9.9,2017-01-21,2017-01-21
+FredNats Ballpark,Fredericksburg,VA,US,Public,1.0,2021-09-26,5.2,2021-09-26,2021-09-26
+Marks & Harrison Amphitheater,Fredericksburg,VA,US,Public,1.0,2016-07-29,10.4,2016-07-29,2016-07-29
+Innsbrook Pavilion,Glen Allen,VA,US,Public,1.0,2015-08-19,11.3,2015-08-19,2015-08-19
+Ferguson Center for the Arts,Newport News,VA,US,Public,1.0,2025-11-08,1.1,2025-11-08,2025-11-08
+Shrine Mont (Shenandoah Valley Music Festival),Orkney Springs,VA,US,Public,1.0,2019-07-26,7.4,2019-07-26,2019-07-26
+Altria Theater,Richmond,VA,US,Public,1.0,2017-11-12,9.1,2017-11-12,2017-11-12
+Berglund Center (Performing Arts Theatre),Roanoke,VA,US,Public,2.0,2024-06-18,2.5,2015-06-30,"2015-06-30, 2024-06-18"
+Harvester Performance Center,Rocky Mount,VA,US,Public,2.0,2025-06-04,1.5,2022-01-31,"2022-01-31, 2025-06-04"
+Wolf Trap (Filene Center),Vienna,VA,US,Public,5.0,2026-06-07,0.5,2015-08-23,"2015-08-23, 2017-08-20, 2022-08-28, 2024-06-02, 2026-06-07"
+Sandler Center for the Performing Arts,Virginia Beach,VA,US,Public,2.0,2022-02-02,4.9,2016-02-19,"2016-02-19, 2022-02-02"
+Art Museums of Colonial Williamsburg (lawn),Williamsburg,VA,US,Public,2.0,2025-06-22,1.5,2024-06-21,"2024-06-21, 2025-06-22"
+Busch Gardens Williamsburg,Williamsburg,VA,US,Public,1.0,2026-04-25,0.6,2026-04-25,2026-04-25
+Stratton Mountain Concert Pavilion,Stratton,VT,US,Public,1.0,2024-08-03,2.4,2024-08-03,2024-08-03
+Northern Quest Resort & Casino,Airway Heights,WA,US,Public,2.0,2025-10-10,1.2,2023-08-28,"2023-08-28, 2025-10-10"
+Mount Baker Theatre,Bellingham,WA,US,Public,1.0,2016-11-11,10.1,2016-11-11,2016-11-11
+Benton County Fairgrounds,Kennewick,WA,US,Public,1.0,2024-08-21,2.3,2024-08-21,2024-08-21
+Washington State Fair,Puyallup,WA,US,Public,3.0,2022-09-05,4.3,2017-09-14,"2017-09-14, 2021-09-06, 2022-09-05"
+Marymoor Park,Redmond,WA,US,Public,1.0,2023-08-27,3.3,2023-08-27,2023-08-27
+ilani Casino Resort,Ridgefield,WA,US,Public,2.0,2025-11-20,1.1,2021-09-05,"2021-09-05, 2025-11-20"
+Paramount Theatre,Seattle,WA,US,Public,1.0,2016-11-12,10.1,2016-11-12,2016-11-12
+Snoqualmie Casino,Snoqualmie,WA,US,Public,1.0,2015-09-27,11.2,2015-09-27,2015-09-27
+Martin Woldson Theater at The Fox,Spokane,WA,US,Public,1.0,2015-09-30,11.2,2015-09-30,2015-09-30
+Walla Walla County Fair,Walla Walla,WA,US,Public,1.0,2023-08-30,3.3,2023-08-30,2023-08-30
+Chateau Ste. Michelle Winery Amphitheatre,Woodinville,WA,US,Public,1.0,2024-08-23,2.3,2024-08-23,2024-08-23
+Central Washington State Fair,Yakima,WA,US,Public,1.0,2015-09-29,11.2,2015-09-29,2015-09-29
+Sozo Sports Complex,Yakima,WA,US,Public,1.0,2026-10-17,0.2,2026-10-17,2026-10-17
+Fox Cities Performing Arts Center,Appleton,WI,US,Public,1.0,2017-04-29,9.6,2017-04-29,2017-04-29
+Big Top Chautauqua,Bayfield,WI,US,Public,1.0,2017-07-16,9.4,2017-07-16,2017-07-16
+Northern Wisconsin State Fair,Chippewa Falls,WI,US,Public,1.0,2017-07-15,9.4,2017-07-15,2017-07-15
+Pablo Center at the Confluence,Eau Claire,WI,US,Public,1.0,2025-05-18,1.6,2025-05-18,2025-05-18
+Capital Credit Union Amphitheater,Green Bay,WI,US,Public,1.0,2024-07-11,2.4,2024-07-11,2024-07-11
+The Woods Golf Club,Green Bay,WI,US,Private/Corporate,1.0,2020-08-22,6.3,2020-08-22,2020-08-22
+La Crosse Center,La Crosse,WI,US,Public,1.0,2018-06-07,8.5,2018-06-07,2018-06-07
+Lake of the Torches Resort Casino,Lac du Flambeau,WI,US,Public,1.0,2016-08-13,10.3,2016-08-13,2016-08-13
+Crystal Grand Music Theatre,Lake Delton,WI,US,Public,1.0,2021-08-13,5.3,2021-08-13,2021-08-13
+Overture Hall,Madison,WI,US,Public,1.0,2017-04-30,9.6,2017-04-30,2017-04-30
+Riverside Theater,Milwaukee,WI,US,Public,2.0,2025-05-23,1.6,2022-12-17,"2022-12-17, 2025-05-23"
+Leach Amphitheater,Oshkosh,WI,US,Public,1.0,2022-08-11,4.3,2022-08-11,2022-08-11
+Wisconsin State Fair Park,West Allis,WI,US,Public,4.0,2026-08-16,0.3,2016-08-14,"2016-08-14, 2017-08-06, 2021-08-14, 2026-08-16"
+Charleston Municipal Auditorium,Charleston,WV,US,Public,1.0,2015-06-29,11.5,2015-06-29,2015-06-29
+Clay Center,Charleston,WV,US,Public,1.0,2021-09-27,5.2,2021-09-27,2021-09-27
+Capitol Theatre,Wheeling,WV,US,Public,1.0,2024-09-21,2.2,2024-09-21,2024-09-21
+The Greenbrier,White Sulphur Springs,WV,US,Private/Corporate,1.0,2016-07-30,10.4,2016-07-30,2016-07-30
+Casper Events Center,Casper,WY,US,Public,1.0,2017-07-07,9.4,2017-07-07,2017-07-07
+Royal Theatre,Canberra,ACT,Australia,Public,1.0,2015-11-13,11.1,2015-11-13,2015-11-13
+Wade Park,Orange,NSW,Australia,Public,1.0,2017-02-12,9.8,2017-02-12,2017-02-12
+Bondi Beach,Sydney,NSW,Australia,Public,1.0,2015-11-14,11.1,2015-11-14,2015-11-14
+ICC Sydney (Darling Harbour),Sydney,NSW,Australia,Public,1.0,2017-02-07,9.8,2017-02-07,2017-02-07
+Tamworth Regional Entertainment & Conference Centre,Tamworth,NSW,Australia,Public,1.0,2017-02-14,9.8,2017-02-14,2017-02-14
+Murrumbidgee Turf Club,Wagga Wagga,NSW,Australia,Public,1.0,2017-02-13,9.8,2017-02-13,2017-02-13
+WIN Entertainment Centre,Wollongong,NSW,Australia,Public,1.0,2017-02-10,9.8,2017-02-10,2017-02-10
+Jupiters Theatre,Gold Coast,QLD,Australia,Public,1.0,2015-11-17,11.1,2015-11-17,2015-11-17
+Sandstone Point Hotel,Sandstone Point (Moreton Bay),QLD,Australia,Public,1.0,2015-11-15,11.1,2015-11-15,2015-11-15
+Townsville Entertainment & Convention Centre,Townsville,QLD,Australia,Public,1.0,2015-11-11,11.1,2015-11-11,2015-11-11
+Adelaide Entertainment Centre,Adelaide,SA,Australia,Public,1.0,2015-11-19,11.1,2015-11-19,2015-11-19
+MyState Bank Arena,Hobart,TAS,Australia,Public,1.0,2017-02-08,9.8,2017-02-08,2017-02-08
+Palais Theatre,Melbourne,VIC,Australia,Public,1.0,2015-11-18,11.1,2015-11-18,2015-11-18
+Kings Park,Perth,WA,Australia,Public,1.0,2015-11-21,11.1,2015-11-21,2015-11-21
+Silvretta Arena,Ischgl,,Austria,Public,1.0,2015-11-28,11,2015-11-28,2015-11-28
+Wiener Stadthalle,Vienna,,Austria,Public,1.0,2017-06-12,9.5,2017-06-12,2017-06-12
+NASCAR cruise,Nassau,,Bahamas,Cruise,1.0,2017-02-01,9.9,2017-02-01,2017-02-01
+Stadsschouwburg Antwerpen,Antwerp,,Belgium,Public,1.0,2019-06-28,7.5,2019-06-28,2019-06-28
+Cirque Royal,Brussels,,Belgium,Public,1.0,2017-06-02,9.5,2017-06-02,2017-06-02
+Sint-Bernardusabdij,Hemiksem,,Belgium,Public,1.0,2022-06-25,4.5,2022-06-25,2022-06-25
+Cowboys Stampede Tent (Calgary Stampede),Calgary,AB,CA,Public,1.0,2017-07-10,9.4,2017-07-10,2017-07-10
+Grey Eagle Resort & Casino,Calgary,AB,CA,Public,3.0,2026-10-19,0.1,2015-08-28,"2015-08-28, 2022-07-28, 2026-10-19"
+WinSport Arena,Calgary,AB,CA,Public,1.0,2025-03-25,1.7,2025-03-25,2025-03-25
+Edmonton Expo Centre,Edmonton,AB,CA,Public,1.0,2025-03-26,1.7,2025-03-26,2025-03-26
+River Cree Resort & Casino,Enoch,AB,CA,Public,2.0,2022-07-29,4.4,2015-08-29,"2015-08-29, 2022-07-29"
+Stampede Grounds,Medicine Hat,AB,CA,Public,1.0,2022-07-30,4.4,2022-07-30,2022-07-30
+Prospera Place,Kelowna,BC,CA,Public,1.0,2025-03-24,1.7,2025-03-24,2025-03-24
+Doug Mitchell Thunderbird Sports Centre (UBC),Vancouver,BC,CA,Public,1.0,2025-03-23,1.7,2025-03-23,2025-03-23
+Orpheum Theatre,Vancouver,BC,CA,Public,1.0,2016-11-09,10.1,2016-11-09,2016-11-09
+PNE Amphitheatre,Vancouver,BC,CA,Public,2.0,2022-09-04,4.3,2015-08-26,"2015-08-26, 2022-09-04"
+Royal Theatre,Victoria,BC,CA,Public,1.0,2016-11-10,10.1,2016-11-10,2016-11-10
+Save-On-Foods Memorial Centre,Victoria,BC,CA,Public,1.0,2025-03-22,1.7,2025-03-22,2025-03-22
+Canada Life Centre,Winnipeg,MB,CA,Public,1.0,2025-03-29,1.7,2025-03-29,2025-03-29
+Mile One Centre,St. John's,NL,CA,Public,1.0,2016-06-29,10.5,2016-06-29,2016-06-29
+Queens Place Emera Centre,Liverpool,NS,CA,Public,1.0,2016-06-30,10.4,2016-06-30,2016-06-30
+Centre 200,Sydney,NS,CA,Public,1.0,2016-07-02,10.4,2016-07-02,2016-07-02
+Rath Eastlink Community Centre,Truro,NS,CA,Public,1.0,2016-07-01,10.4,2016-07-01,2016-07-01
+Tecumseh Park,Chatham,ON,CA,Public,1.0,2015-08-08,11.3,2015-08-08,2015-08-08
+Sudbury Community Arena,Greater Sudbury,ON,CA,Public,1.0,2025-04-05,1.7,2025-04-05,2025-04-05
+Canada Life Place,London,ON,CA,Public,1.0,2025-04-02,1.7,2025-04-02,2025-04-02
+Paramount Fine Foods Centre,Mississauga,ON,CA,Public,1.0,2025-04-03,1.7,2025-04-03,2025-04-03
+Fallsview Casino Resort,Niagara Falls,ON,CA,Public,5.0,2024-11-17,2.1,2016-09-29,"2016-09-29, 2016-09-30, 2016-10-01, 2024-11-16, 2024-11-17"
+Peterborough Memorial Centre,Peterborough,ON,CA,Public,1.0,2025-04-04,1.7,2025-04-04,2025-04-04
+Casino Rama,Rama (Orillia),ON,CA,Public,4.0,2022-10-22,4.1,2015-10-22,"2015-10-22, 2015-10-23, 2022-10-21, 2022-10-22"
+Hollinger Park,Timmins,ON,CA,Public,1.0,2018-06-24,8.5,2018-06-24,2018-06-24
+Complexe Pointe-Claire,Pointe-Claire,QC,CA,Public,1.0,2025-06-21,1.5,2025-06-21,2025-06-21
+Brandt Centre,Regina,SK,CA,Public,1.0,2025-03-28,1.7,2025-03-28,2025-03-28
+SaskTel Centre,Saskatoon,SK,CA,Public,1.0,2025-03-27,1.7,2025-03-27,2025-03-27
+Holland America MS Eurodam (cruise),Bahamas,,Caribbean,Cruise,1.0,2019-11-05,7.1,2019-11-05,2019-11-05
+Beach Boys cruise,Caribbean,,Caribbean,Cruise,1.0,2023-03-03,3.8,2023-03-03,2023-03-03
+Celebrity Infinity (cruise),St. Maarten,,Caribbean,Cruise,1.0,2019-04-02,7.7,2019-04-02,2019-04-02
+Malt Shop Memories Cruise,St. Maarten / Curaçao,,Caribbean,Cruise,1.0,2017-11-08,9.1,2017-11-08,2017-11-08
+"Holland America MS Maasdam (cruise, docked)",Philipsburg,St. Maarten,Caribbean,Cruise,1.0,2024-10-30,2.1,2024-10-30,2024-10-30
+Celebrity Silhouette (cruise),Willemstad,,Curaçao,Cruise,1.0,2026-03-31,0.7,2026-03-31,2026-03-31
+Lucerna Great Hall,Prague,,Czech Republic,Public,1.0,2019-06-16,7.5,2019-06-16,2019-06-16
+Prague Congress Centre,Prague,,Czech Republic,Public,1.0,2017-06-10,9.5,2017-06-10,2017-06-10
+Roskilde Kongrescenter,Roskilde,,Denmark,Public,1.0,2019-06-20,7.5,2019-06-20,2019-06-20
+L'Olympia,Paris,,France,Public,3.0,2022-06-27,4.5,2017-06-01,"2017-06-01, 2019-06-27, 2022-06-27"
+Château de Tilloloy,Tilloloy,,France,Public,1.0,2017-06-25,9.5,2017-06-25,2017-06-25
+Burg Abenberg,Abenberg,,Germany,Public,1.0,2019-06-30,7.4,2019-06-30,2019-06-30
+Mercedes-Benz Arena,Berlin,,Germany,Public,1.0,2015-12-08,11,2015-12-08,2015-12-08
+Tempodrom,Berlin,,Germany,Public,2.0,2022-07-07,4.4,2017-06-08,"2017-06-08, 2022-07-07"
+Verti Music Hall,Berlin,,Germany,Public,1.0,2019-07-16,7.4,2019-07-16,2019-07-16
+ÖVB-Arena (AWD-Dome),Bremen,,Germany,Public,1.0,2015-12-06,11,2015-12-06,2015-12-06
+Lanxess Arena,Cologne,,Germany,Public,2.0,2015-12-19,11,2015-12-18,"2015-12-18, 2015-12-19"
+Westfalenhallen,Dortmund,,Germany,Public,1.0,2015-12-17,11,2015-12-17,2015-12-17
+Freilichtbühne Junge Garde,Dresden,,Germany,Public,2.0,2022-07-08,4.4,2019-07-17,"2019-07-17, 2022-07-08"
+Mitsubishi Electric Halle,Düsseldorf,,Germany,Public,2.0,2019-07-02,7.4,2017-06-17,"2017-06-17, 2019-07-02"
+Messehalle Erfurt,Erfurt,,Germany,Public,1.0,2015-12-09,11,2015-12-09,2015-12-09
+Alte Oper,Frankfurt,,Germany,Public,1.0,2017-06-16,9.5,2017-06-16,2017-06-16
+Festhalle Frankfurt,Frankfurt,,Germany,Public,2.0,2015-12-02,11,2015-12-01,"2015-12-01, 2015-12-02"
+Jahrhunderthalle,Frankfurt,,Germany,Public,1.0,2019-06-29,7.5,2019-06-29,2019-06-29
+Zelt-Musik-Festival (Mundenhof),Freiburg,,Germany,Public,1.0,2019-07-22,7.4,2019-07-22,2019-07-22
+Freilichtbühne Peißnitz,Halle,,Germany,Public,1.0,2019-07-19,7.4,2019-07-19,2019-07-19
+Barclaycard Arena (O2 World),Hamburg,,Germany,Public,2.0,2015-12-05,11,2015-12-04,"2015-12-04, 2015-12-05"
+Mehr! Theater am Großmarkt,Hamburg,,Germany,Public,1.0,2017-06-07,9.5,2017-06-07,2017-06-07
+Swiss Life Hall,Hanover,,Germany,Public,1.0,2019-06-18,7.5,2019-06-18,2019-06-18
+TUI Arena,Hanover,,Germany,Public,1.0,2015-12-03,11,2015-12-03,2015-12-03
+Haus Auensee,Leipzig,,Germany,Public,1.0,2016-02-05,10.8,2016-02-05,2016-02-05
+Marktplatz (Stimmen Festival),Lörrach,,Germany,Public,1.0,2025-07-18,1.4,2025-07-18,2025-07-18
+Seebühne Elbauenpark,Magdeburg,,Germany,Public,1.0,2022-07-06,4.4,2022-07-06,2022-07-06
+SAP Arena,Mannheim,,Germany,Public,1.0,2015-12-16,11,2015-12-16,2015-12-16
+Circus Krone,Munich,,Germany,Public,2.0,2019-07-20,7.4,2017-06-11,"2017-06-11, 2019-07-20"
+Olympiahalle,Munich,,Germany,Public,3.0,2015-12-13,11,2015-12-11,"2015-12-11, 2015-12-12, 2015-12-13"
+König-Pilsener-Arena,Oberhausen,,Germany,Public,1.0,2015-12-20,11,2015-12-20,2015-12-20
+Hanns-Martin-Schleyer-Halle,Stuttgart,,Germany,Public,1.0,2015-12-15,11,2015-12-15,2015-12-15
+Liederhalle (Kultur- & Kongresszentrum),Stuttgart,,Germany,Public,2.0,2019-07-21,7.4,2017-06-15,"2017-06-15, 2019-07-21"
+Stadthalle Zwickau,Zwickau,,Germany,Public,1.0,2017-06-09,9.5,2017-06-09,2017-06-09
+Queen Elizabeth Stadium,Hong Kong (Wan Chai),,Hong Kong,Public,2.0,2016-03-19,10.7,2016-03-18,"2016-03-18, 2016-03-19"
+Bord Gáis Energy Theatre,Dublin,,Ireland,Public,1.0,2017-05-21,9.6,2017-05-21,2017-05-21
+Auditorium Parco della Musica (Sala Santa Cecilia),Rome,,Italy,Public,1.0,2017-06-27,9.5,2017-06-27,2017-06-27
+Billboard Live Osaka,Osaka,,Japan,Public,1.0,2016-03-26,10.7,2016-03-26,2016-03-26
+Billboard Live Tokyo,Tokyo,,Japan,Public,2.0,2016-03-24,10.7,2016-03-23,"2016-03-23, 2016-03-24"
+d'Coque,Luxembourg City,,Luxembourg,Public,1.0,2015-11-30,11,2015-11-30,2015-11-30
+Estadio Alfredo Harp Helú,Mexico City,CDMX,Mexico,Public,1.0,2025-11-29,1,2025-11-29,2025-11-29
+Explanada de los Héroes,Monterrey,NL,Mexico,Public,1.0,2025-11-02,1.1,2025-11-02,2025-11-02
+"Salle des Étoiles, Monte-Carlo Sporting",Monte Carlo,,Monaco,Public,1.0,2019-07-13,7.4,2019-07-13,2019-07-13
+Domineeskamp,Raalte,,Netherlands,Public,1.0,2017-06-03,9.5,2017-06-03,2017-06-03
+"Maasvlakte 2 (outdoor, with symphony)",Rotterdam,,Netherlands,Public,1.0,2019-07-05,7.4,2019-07-05,2019-07-05
+Nieuwe Luxor Theater,Rotterdam,,Netherlands,Public,2.0,2019-07-03,7.4,2017-06-05,"2017-06-05, 2019-07-03"
+013 Poppodium,Tilburg,,Netherlands,Public,1.0,2022-06-26,4.5,2022-06-26,2022-06-26
+ASB Arena Baypark,Tauranga,BOP,New Zealand,Public,1.0,2015-11-24,11,2015-11-24,2015-11-24
+Hellerudsletta,Skjetten,,Norway,Public,1.0,2022-06-18,4.5,2022-06-18,2022-06-18
+Jardins do Palácio Marquês de Pombal,Oeiras,,Portugal,Public,1.0,2022-07-01,4.4,2022-07-01,2022-07-01
+Incheba Expo,Bratislava,,Slovakia,Public,1.0,2017-06-13,9.5,2017-06-13,2017-06-13
+Conrad Seoul,Seoul,,South Korea,Private/Corporate,1.0,2016-03-21,10.7,2016-03-21,2016-03-21
+Jardins del Palau Reial de Pedralbes,Barcelona,,Spain,Public,3.0,2022-06-29,4.5,2017-06-20,"2017-06-20, 2019-07-12, 2022-06-29"
+Casa de Cultura de Burjassot,Burjassot,,Spain,Public,1.0,2017-06-21,9.5,2017-06-21,2017-06-21
+Castillo Sohail,Fuengirola,,Spain,Public,1.0,2017-06-24,9.5,2017-06-24,2017-06-24
+Bodegas González Byass (Tío Pepe Festival),Jerez de la Frontera,,Spain,Public,1.0,2025-07-29,1.4,2025-07-29,2025-07-29
+Nuevo Teatro Alcalá,Madrid,,Spain,Public,1.0,2017-06-22,9.5,2017-06-22,2017-06-22
+Auditorio Marbella,Marbella,,Spain,Public,1.0,2025-07-28,1.4,2025-07-28,2025-07-28
+Starlite Festival (La Cantera de Nagüeles),Marbella,,Spain,Public,1.0,2019-07-11,7.4,2019-07-11,2019-07-11
+Trui Son Fusteret,Palma de Mallorca,,Spain,Public,1.0,2017-06-18,9.5,2017-06-18,2017-06-18
+Espai La Ciutadella,Roses,,Spain,Public,1.0,2025-07-26,1.4,2025-07-26,2025-07-26
+Teatro Kursaal,San Sebastián,,Spain,Public,1.0,2025-07-23,1.4,2025-07-23,2025-07-23
+Jardines Terramar,Sitges,,Spain,Public,1.0,2025-07-25,1.4,2025-07-25,2025-07-25
+Centro Ola BBK,Sondika (Bilbao),,Spain,Public,1.0,2019-06-14,7.5,2019-06-14,2019-06-14
+Folkets Park,Huskvarna,,Sweden,Public,1.0,2022-06-20,4.5,2022-06-20,2022-06-20
+Skansen,Stockholm,,Sweden,Public,1.0,2022-06-19,4.5,2022-06-19,2022-06-19
+Plaine de Tourbillon (Sion sous les étoiles),Sion,,Switzerland,Public,1.0,2025-07-15,1.4,2025-07-15,2025-07-15
+Dolder Eisbahn,Zurich,,Switzerland,Public,1.0,2022-07-12,4.4,2022-07-12,2022-07-12
+Kongresshaus Zürich,Zurich,,Switzerland,Public,1.0,2017-06-14,9.5,2017-06-14,2017-06-14
+Theater 11,Zurich,,Switzerland,Public,1.0,2019-07-09,7.4,2019-07-09,2019-07-09
+O2 Academy Birmingham,Birmingham,England,UK,Public,1.0,2015-05-29,11.5,2015-05-29,2015-05-29
+Bournemouth International Centre,Bournemouth,England,UK,Public,1.0,2019-06-21,7.5,2019-06-21,2019-06-21
+Brighton Centre,Brighton,England,UK,Public,2.0,2019-07-06,7.4,2015-06-03,"2015-06-03, 2019-07-06"
+Cornbury Music Festival (Great Tew Park),Chipping Norton,England,UK,Public,1.0,2019-07-07,7.4,2019-07-07,2019-07-07
+Hampton Court Palace Festival,East Molesey,England,UK,Public,2.0,2018-06-16,8.5,2018-06-15,"2018-06-15, 2018-06-16"
+Englefield House,Englefield,England,UK,Public,1.0,2025-07-20,1.4,2025-07-20,2025-07-20
+Sage Gateshead,Gateshead,England,UK,Public,1.0,2017-05-25,9.5,2017-05-25,2017-05-25
+The Piece Hall,Halifax,England,UK,Public,1.0,2026-06-17,0.5,2026-06-17,2026-06-17
+Bonus Arena,Kingston upon Hull,England,UK,Public,1.0,2019-06-22,7.5,2019-06-22,2019-06-22
+Annabel's,London,England,UK,Private/Corporate,1.0,2015-06-02,11.5,2015-06-02,2015-06-02
+Live at Chelsea,London,England,UK,Public,1.0,2026-06-14,0.5,2026-06-14,2026-06-14
+Royal Albert Hall,London,England,UK,Public,7.0,2022-06-24,4.5,2015-05-30,"2015-05-30, 2015-05-31, 2017-05-18, 2017-05-19, 2019-06-24, 2019-06-25, 2022-06-24"
+The Arts Club,London,England,UK,Private/Corporate,1.0,2017-05-17,9.6,2017-05-17,2017-05-17
+O2 Apollo Manchester,Manchester,England,UK,Public,1.0,2015-05-27,11.5,2015-05-27,2015-05-27
+Dreamland,Margate,England,UK,Public,1.0,2022-06-23,4.5,2022-06-23,2022-06-23
+Scarborough Open Air Theatre,Scarborough,England,UK,Public,1.0,2017-05-24,9.5,2017-05-24,2017-05-24
+Sheffield City Hall,Sheffield,England,UK,Public,1.0,2015-05-28,11.5,2015-05-28,2015-05-28
+Guildhall Square,Southampton,England,UK,Public,1.0,2026-06-18,0.5,2026-06-18,2026-06-18
+Wolverhampton Civic Hall,Wolverhampton,England,UK,Public,1.0,2026-06-19,0.5,2026-06-19,2026-06-19
+Custom House Square,Belfast,Northern Ireland,UK,Public,1.0,2026-06-21,0.5,2026-06-21,2026-06-21
+SSE Arena Belfast,Belfast,Northern Ireland,UK,Public,1.0,2017-05-20,9.6,2017-05-20,2017-05-20
+Edinburgh Playhouse,Edinburgh,Scotland,UK,Public,1.0,2026-06-16,0.5,2026-06-16,2026-06-16
+Clyde Auditorium,Glasgow,Scotland,UK,Public,1.0,2017-05-26,9.5,2017-05-26,2017-05-26
+Inverness Leisure,Inverness,Scotland,UK,Public,1.0,2017-05-27,9.5,2017-05-27,2017-05-27
+East Links,Montrose,Scotland,UK,Public,1.0,2017-05-28,9.5,2017-05-28,2017-05-28
+Motorpoint Arena Cardiff,Cardiff,Wales,UK,Public,1.0,2015-06-04,11.5,2015-06-04,2015-06-04
