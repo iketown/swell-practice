@@ -34,6 +34,7 @@ import {
   ShowFormDialog,
   VenueFormDialog,
 } from "@/components/venue-history/venue-forms";
+import { VenuePrivatePanel } from "@/components/venue-history/venue-private-panel";
 import { cn } from "@/lib/utils";
 import {
   applyPatch,
@@ -535,6 +536,7 @@ function VenueDetail({
         </ul>
         {hidden > 0 && <p className="mt-1 text-xs text-muted-foreground">Faded dates are outside the current filters.</p>}
       </div>
+      {canEdit && <VenuePrivatePanel venueId={venue.id} />}
       {venue.lat !== null && venue.lng !== null && (
         <a
           className="text-sm text-primary underline underline-offset-2"

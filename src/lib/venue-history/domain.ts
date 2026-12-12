@@ -356,3 +356,91 @@ export function yearsSince(date: string, today = new Date()) {
   const then = new Date(`${date}T00:00:00Z`).getTime();
   return (today.getTime() - then) / (365.25 * 24 * 60 * 60 * 1000);
 }
+
+// ---------------------------------------------------------------------------
+// Private venue details: contacts, document links (production sheets) and the
+// venue profile imported from Master Tour. Editors only; never part of the
+// password-gated snapshot. Collections: venueContacts, venueLinks, venueDetails,
+// venueDayNotes, venueAdvances.
+
+export const contactKinds = [
+  "venue",
+  "promoter",
+  "sound",
+  "lights",
+  "backline",
+  "video",
+  "transport",
+  "catering",
+  "local crew",
+  "hotel",
+  "other",
+] as const;
+export type ContactKind = (typeof contactKinds)[number];
+
+export const venueContactSchema = z.object({
+  id: z.string().min(1),
+  venueId: z.string().min(1),
+  kind: z.enum(contactKinds),
+  name: trimmed(160),
+  title: trimmed(160),
+  company: trimmed(160),
+  phone: trimmed(80),
+  email: trimmed(200),
+  notes: trimmed(2000),
+  source: trimmed(80),
+  /** Latest show date this contact was attached to (YYYY-MM-DD), for sorting. */
+  lastSeen: z.string(),
+});
+export type VenueContact = z.infer<typeof venueContactSchema>;
+
+export const venueLinkSchema = z.object({
+  id: z.string().min(1),
+  venueId: z.string().min(1),
+  date: z.string(),
+  label: trimmed(200),
+  url: z.string().url(),
+  /** Where the link was found, e.g. "Master Tour · schedule". */
+  source: trimmed(120),
+});
+export type VenueLink = z.infer<typeof venueLinkSchema>;
+
+/** One labelled section of the Master Tour venue profile (production, equipment, …). */
+export type VenueDetailSection = { title: string; fields: { label: string; value: string }[] };
+
+export type VenueDetails = {
+  address: string;
+  website: string;
+  emails: string[];
+  capacity: string;
+  venueType: string;
+  sections: VenueDetailSection[];
+  source: string;
+  sourceDate: string;
+};
+
+/**
+ * A production advance for one show date, from a production spreadsheet tab
+ * (promoter, venue, schedule, sound, lights, backline, video, catering…).
+ */
+export type VenueAdvance = {
+  id: string;
+  date: string;
+  header: { client: string; event: string };
+  schedule: { label: string; value: string }[];
+  sections: (VenueDetailSection & { name: string })[];
+  /** Spreadsheet the tab came from, and the archive copy in Drive. */
+  sourceLabel: string;
+  sourceTab: string;
+  archiveUrl: string;
+};
+
+export type VenueDayNote = { id: string; date: string; dayType: string; text: string; source: string };
+
+export type VenuePrivate = {
+  details: VenueDetails | null;
+  dayNotes: VenueDayNote[];
+  advances: VenueAdvance[];
+  contacts: VenueContact[];
+  links: VenueLink[];
+};

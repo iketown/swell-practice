@@ -45,3 +45,6 @@ next-env.d.ts
 # Local render intermediates, temporary dependencies and emulator output
 /tmp/
 /firestore-debug.log
+
+# Master Tour API pulls (crew contacts, private)
+/data/eventric/

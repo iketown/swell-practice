@@ -215,6 +215,23 @@ service cloud.firestore {
     match /venueEditors/{email} {
       allow read, write: if false;
     }
+    // Contacts, document links and venue profiles (from Master Tour): served
+    // to signed-in venue editors only, by the Admin SDK.
+    match /venueContacts/{contactId} {
+      allow read, write: if false;
+    }
+    match /venueLinks/{linkId} {
+      allow read, write: if false;
+    }
+    match /venueDetails/{venueId} {
+      allow read, write: if false;
+    }
+    match /venueDayNotes/{noteId} {
+      allow read, write: if false;
+    }
+    match /venueAdvances/{advanceId} {
+      allow read, write: if false;
+    }
     match /gearAgentCheckIns/{operationId} {
       // Ronnie's idempotency receipts are written only by the authenticated API.
       allow read, write: if false;

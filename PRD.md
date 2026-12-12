@@ -588,6 +588,33 @@ A research tool for booking: every venue an act has played and when. Seeded from
 
 All four collections are server-only (client rules deny everything). `/venues` checks a password cookie (`VENUE_ACCESS_PASSWORD`, signed with `VENUE_SESSION_SECRET` or `BAND_SESSION_SECRET`, 90 days) and reads through the Admin SDK with a one-hour cache that every edit expires. Edits go through `/api/venue-history`, which verifies the Firebase ID token: master admins (`NEXT_PUBLIC_ADMIN_EMAILS`) and emails in `venueEditors` may edit; only master admins may add or remove editors. Adding an editor creates their Firebase Auth account if needed and returns a set-password link; the editor role grants nothing outside venue history. Deleting a venue requires it to have no dates; duplicates are merged instead (dates move, the old name becomes a former name). Coordinates come from OpenStreetMap (Nominatim and Photon), whose results may be stored; the map is drawn with Mapbox GL (`NEXT_PUBLIC_MAPBOX_TOKEN`). Import tooling lives in `tools/venue-history/`.
 
+#### Private venue details: `venueContacts`, `venueLinks`, `venueDetails`, `venueDayNotes`, `venueAdvances`
+
+Contacts and production detail for each venue, imported from Master Tour (Eventric API) and from production spreadsheets. Shown only to signed-in venue editors (`GET /api/venue-history/private?venueId=`), never to password-only viewers and never in the cached snapshot.
+
+```ts
+// venueContacts/{id}   one person or role at a venue; id = venueId + hash(kind, name, title, phone, email)
+{ venueId; kind: "venue" | "promoter" | "sound" | "lights" | "backline" | "video" | "transport" | "catering" | "local crew" | "hotel" | "other";
+  name; title; company; phone; email; notes; source; lastSeen: "YYYY-MM-DD" }
+
+// venueLinks/{id}      document links (production sheets etc.) found in notes and schedules
+{ venueId; date; label; url; source }
+
+// venueDetails/{venueId}  latest Master Tour venue profile (facility logins are never copied)
+{ address; website; emails: string[]; capacity; venueType;
+  sections: { title; fields: { label; value }[] }[];   // Production, Equipment, Facilities, Local crew, Logistics
+  source; sourceDate }
+
+// venueDayNotes/{id}   a show day's general notes from Master Tour (guests, orchestra, subs…)
+{ venueId; date; dayType; text; source }
+
+// venueAdvances/{id}   one production-spreadsheet tab (one show date)
+{ venueId; date; header: { client; event }; schedule: { label; value }[];
+  sections: { title; name; fields: { label; value }[] }[]; sourceLabel; sourceTab; archiveUrl }
+```
+
+Tooling in `tools/eventric/`: `pull.mjs` (read-only, signed Master Tour API v5 requests; `MASTERTOUR_KEY` / `MASTERTOUR_SECRET`), `compare.mjs`, `parse_production_sheet.py`, and `import.mjs` (idempotent; also adds missing show dates, names "Venue unknown" dates, and upgrades city-center pins within 40 km). Raw pulls live in the git-ignored `data/eventric/`; production spreadsheets are archived as copies in Google Drive.
+
 ## 10. Firebase Storage Paths
 
 ```text
