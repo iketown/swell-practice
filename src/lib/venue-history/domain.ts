@@ -391,8 +391,44 @@ export const venueContactSchema = z.object({
   source: trimmed(80),
   /** Latest show date this contact was attached to (YYYY-MM-DD), for sorting. */
   lastSeen: z.string(),
+  /** Every show date this contact was attached to, newest first. */
+  dates: z.array(z.string()).default([]),
 });
 export type VenueContact = z.infer<typeof venueContactSchema>;
+
+// Venue-wide numbers that stay useful for every date (main line, box office…).
+const permanentTitle = /^(main|public|box office|ticket|production office|switchboard|general|office)\b/i;
+
+export type GroupedContacts = {
+  /** The buyer/promoter for any date: always shown first. */
+  promoters: VenueContact[];
+  /** Venue-wide numbers (main line, box office, production office). */
+  venue: VenueContact[];
+  /** Everyone else (production manager, hospitality, catering, vendors), by show date. */
+  byDate: { date: string; contacts: VenueContact[] }[];
+};
+
+export function groupVenueContacts(contacts: VenueContact[]): GroupedContacts {
+  const byNewest = (a: VenueContact, b: VenueContact) => b.lastSeen.localeCompare(a.lastSeen);
+  const promoters = contacts.filter((c) => c.kind === "promoter").sort(byNewest);
+  const venue = contacts
+    .filter((c) => c.kind === "venue" && !c.name && (!c.title || permanentTitle.test(c.title)))
+    .sort(byNewest);
+  const placed = new Set([...promoters, ...venue]);
+  const dates = new Map<string, VenueContact[]>();
+  for (const c of contacts) {
+    if (placed.has(c)) continue;
+    for (const date of c.dates.length ? c.dates : [c.lastSeen]) {
+      const list = dates.get(date) ?? [];
+      list.push(c);
+      dates.set(date, list);
+    }
+  }
+  const byDate = [...dates]
+    .sort(([a], [b]) => b.localeCompare(a))
+    .map(([date, list]) => ({ date, contacts: list.sort((a, b) => a.kind.localeCompare(b.kind) || a.name.localeCompare(b.name)) }));
+  return { promoters, venue, byDate };
+}
 
 export const venueLinkSchema = z.object({
   id: z.string().min(1),

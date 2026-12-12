@@ -34,7 +34,7 @@ import {
   ShowFormDialog,
   VenueFormDialog,
 } from "@/components/venue-history/venue-forms";
-import { VenuePrivatePanel } from "@/components/venue-history/venue-private-panel";
+import { VenuePrivatePanel, VenuePromoterPanel } from "@/components/venue-history/venue-private-panel";
 import { cn } from "@/lib/utils";
 import {
   applyPatch,
@@ -508,6 +508,8 @@ function VenueDetail({
           )}
         </div>
       )}
+
+      {canEdit && <VenuePromoterPanel venueId={venue.id} />}
 
       <div className="flex flex-col">
         <h3 className="mb-1 text-sm font-medium tracking-wide text-muted-foreground uppercase">Dates</h3>

@@ -4,33 +4,103 @@ import { FileTextIcon, MailIcon, PhoneIcon } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Skeleton } from "@/components/ui/skeleton";
-import { formatShowDate, type VenuePrivate } from "@/lib/venue-history/domain";
+import { formatShowDate, groupVenueContacts, type VenueContact, type VenuePrivate } from "@/lib/venue-history/domain";
 
 import { venueRequest } from "./venue-editor-access";
 
 const heading = "mb-1 text-sm font-medium tracking-wide text-muted-foreground uppercase";
 
-/** Contacts, document links and the Master Tour venue profile. Editors only. */
-export function VenuePrivatePanel({ venueId }: { venueId: string }) {
-  const [state, setState] = useState<{ venueId: string; data?: VenuePrivate; error?: string } | null>(null);
+// One request per venue, shared by the promoter block and the rest of the panel.
+const cache = new Map<string, Promise<VenuePrivate>>();
+function loadVenuePrivate(venueId: string) {
+  let request = cache.get(venueId);
+  if (!request) {
+    request = venueRequest<VenuePrivate>(`/api/venue-history/private?venueId=${encodeURIComponent(venueId)}`);
+    request.catch(() => cache.delete(venueId));
+    cache.set(venueId, request);
+  }
+  return request;
+}
 
+function useVenuePrivate(venueId: string) {
+  const [state, setState] = useState<{ venueId: string; data?: VenuePrivate; error?: string } | null>(null);
   useEffect(() => {
     let live = true;
-    venueRequest<VenuePrivate>(`/api/venue-history/private?venueId=${encodeURIComponent(venueId)}`)
+    loadVenuePrivate(venueId)
       .then((data) => live && setState({ venueId, data }))
       .catch((error: Error) => live && setState({ venueId, error: error.message }));
     return () => {
       live = false;
     };
   }, [venueId]);
+  return state && state.venueId === venueId ? state : null;
+}
 
-  if (!state || state.venueId !== venueId) return <Skeleton className="h-24 w-full" />;
+/** The promoter for this venue: shown first, above the dates. Editors only. */
+export function VenuePromoterPanel({ venueId }: { venueId: string }) {
+  const state = useVenuePrivate(venueId);
+  if (!state) return <Skeleton className="h-16 w-full" />;
   if (state.error) return <p className="text-sm text-destructive">{state.error}</p>;
+  const { promoters } = groupVenueContacts(state.data!.contacts);
+  return (
+    <section>
+      <h3 className={heading}>Promoter</h3>
+      {promoters.length ? (
+        <ul className="divide-y rounded-lg border border-primary/40 bg-primary/5">
+          {promoters.map((c) => (
+            <ContactCard key={c.id} contact={c} showDates />
+          ))}
+        </ul>
+      ) : (
+        <p className="text-sm text-muted-foreground">No promoter on file for this venue.</p>
+      )}
+    </section>
+  );
+}
+
+/** Venue numbers, contacts by date, advances, notes, documents and profile. Editors only. */
+export function VenuePrivatePanel({ venueId }: { venueId: string }) {
+  const state = useVenuePrivate(venueId);
+  if (!state) return <Skeleton className="h-24 w-full" />;
+  if (state.error) return null; // the promoter block already shows the error
   const { details, dayNotes, advances, contacts, links } = state.data!;
   if (!details && !dayNotes.length && !advances.length && !contacts.length && !links.length) return null;
+  const grouped = groupVenueContacts(contacts);
 
   return (
     <div className="flex flex-col gap-4">
+      {grouped.venue.length > 0 && (
+        <section>
+          <h3 className={heading}>Venue numbers</h3>
+          <ul className="divide-y rounded-lg border">
+            {grouped.venue.map((c) => (
+              <ContactCard key={c.id} contact={c} />
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {grouped.byDate.length > 0 && (
+        <section>
+          <h3 className={heading}>Contacts by date</h3>
+          <div className="flex flex-col gap-1.5">
+            {grouped.byDate.map(({ date, contacts: list }) => (
+              <details key={date} className="rounded-lg border">
+                <summary className="cursor-pointer px-3 py-2 text-sm">
+                  <span className="font-medium tabular-nums">{formatShowDate(date)}</span>
+                  <span className="text-muted-foreground"> · {list.length} {list.length === 1 ? "contact" : "contacts"}</span>
+                </summary>
+                <ul className="divide-y border-t">
+                  {list.map((c) => (
+                    <ContactCard key={c.id} contact={c} />
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
       {links.length > 0 && (
         <section>
           <h3 className={heading}>Documents</h3>
@@ -128,40 +198,6 @@ export function VenuePrivatePanel({ venueId }: { venueId: string }) {
         </section>
       )}
 
-      {contacts.length > 0 && (
-        <section>
-          <h3 className={heading}>Contacts</h3>
-          <ul className="divide-y rounded-lg border">
-            {contacts.map((c) => (
-              <li key={c.id} className="flex flex-col gap-0.5 px-3 py-2 text-sm">
-                <span>
-                  <span className="font-medium">{c.name || c.title || "Contact"}</span>
-                  {c.name && c.title && <span className="text-muted-foreground"> · {c.title}</span>}
-                  {c.company && <span className="text-muted-foreground"> · {c.company}</span>}
-                </span>
-                <span className="flex flex-wrap gap-x-3 text-muted-foreground">
-                  {c.phone && (
-                    <a href={`tel:${c.phone.replace(/[^\d+]/g, "")}`} className="inline-flex items-center gap-1 hover:text-foreground">
-                      <PhoneIcon className="size-3" aria-hidden /> {c.phone}
-                    </a>
-                  )}
-                  {c.email && (
-                    <a href={`mailto:${c.email}`} className="inline-flex items-center gap-1 break-all hover:text-foreground">
-                      <MailIcon className="size-3" aria-hidden /> {c.email}
-                    </a>
-                  )}
-                </span>
-                <span className="text-xs text-muted-foreground">
-                  {c.kind[0].toUpperCase() + c.kind.slice(1)} contact
-                  {c.lastSeen && ` · ${formatShowDate(c.lastSeen)}`}
-                </span>
-                {c.notes && <span className="text-xs whitespace-pre-line">{c.notes}</span>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
       {details && (
         <section>
           <h3 className={heading}>Venue profile</h3>
@@ -202,5 +238,40 @@ export function VenuePrivatePanel({ venueId }: { venueId: string }) {
         </section>
       )}
     </div>
+  );
+}
+
+const kindLabel = (kind: VenueContact["kind"]) => kind[0].toUpperCase() + kind.slice(1);
+
+function ContactCard({ contact: c, showDates = false }: { contact: VenueContact; showDates?: boolean }) {
+  const dates = c.dates.length ? c.dates : c.lastSeen ? [c.lastSeen] : [];
+  return (
+    <li className="flex flex-col gap-0.5 px-3 py-2 text-sm">
+      <span>
+        <span className="font-medium">{c.name || c.company || c.title || "Contact"}</span>
+        {c.name && c.title && <span className="text-muted-foreground"> · {c.title}</span>}
+        {c.company && c.company !== (c.name || c.company) && <span className="text-muted-foreground"> · {c.company}</span>}
+        {!c.name && c.company && c.title && <span className="text-muted-foreground"> · {c.title}</span>}
+      </span>
+      <span className="flex flex-wrap gap-x-3 text-muted-foreground">
+        {c.phone && (
+          <a href={`tel:${c.phone.replace(/[^\d+]/g, "")}`} className="inline-flex items-center gap-1 hover:text-foreground">
+            <PhoneIcon className="size-3" aria-hidden /> {c.phone}
+          </a>
+        )}
+        {c.email && (
+          <a href={`mailto:${c.email}`} className="inline-flex items-center gap-1 break-all hover:text-foreground">
+            <MailIcon className="size-3" aria-hidden /> {c.email}
+          </a>
+        )}
+      </span>
+      {c.notes && <span className="text-xs whitespace-pre-line text-muted-foreground">{c.notes}</span>}
+      {c.kind !== "venue" && c.kind !== "promoter" && <span className="text-xs text-muted-foreground">{kindLabel(c.kind)}</span>}
+      {showDates && dates.length > 0 && (
+        <span className="text-xs text-muted-foreground">
+          {dates.length === 1 ? formatShowDate(dates[0]) : `${dates.length} dates, latest ${formatShowDate(dates[0])}`}
+        </span>
+      )}
+    </li>
   );
 }

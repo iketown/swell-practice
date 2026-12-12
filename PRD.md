@@ -595,7 +595,11 @@ Contacts and production detail for each venue, imported from Master Tour (Eventr
 ```ts
 // venueContacts/{id}   one person or role at a venue; id = venueId + hash(kind, name, title, phone, email)
 { venueId; kind: "venue" | "promoter" | "sound" | "lights" | "backline" | "video" | "transport" | "catering" | "local crew" | "hotel" | "other";
-  name; title; company; phone; email; notes; source; lastSeen: "YYYY-MM-DD" }
+  name; title; company; phone; email; notes; source;
+  lastSeen: "YYYY-MM-DD"; dates: string[] }        // every show date it was attached to, newest first
+// Booking/talent titles (Booking, Talent Buyer, Director of Concerts…) are stored as kind "promoter".
+// The panel shows promoters first (above the dates), then venue-wide numbers, then everyone else
+// grouped by show date in accordions (groupVenueContacts in lib/venue-history/domain.ts).
 
 // venueLinks/{id}      document links (production sheets etc.) found in notes and schedules
 { venueId; date; label; url; source }

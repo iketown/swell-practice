@@ -173,6 +173,19 @@ function linksIn(text, where) {
   return out;
 }
 
+// Booking/talent titles on venue records are the buyer: treat as promoter.
+const PROMOTER_TITLE = /promot|talent|buyer|booking|presenter|director of (concerts|programming|entertainment)|entertainment director|programming/i;
+
+function addContact(venueId, date, c, source) {
+  const contact = { ...c };
+  if (contact.kind === "venue" && PROMOTER_TITLE.test(`${contact.title} ${contact.notes}`) && !/bus tour/i.test(contact.title)) contact.kind = "promoter";
+  const id = `${venueId}-${hash(contact.kind, norm(contact.name), norm(contact.title), contact.phone.replace(/\D/g, ""), contact.email.toLowerCase())}`;
+  const prev = plan.contacts.get(id);
+  const dates = [...new Set([...(prev?.dates ?? []), date])].sort().reverse();
+  const newer = !prev || prev.lastSeen < date;
+  plan.contacts.set(id, { ...(newer ? { ...contact, venueId, source } : prev), dates, lastSeen: dates[0] });
+}
+
 function contactsOf(event) {
   const out = [];
   const push = (c) => {
@@ -197,8 +210,22 @@ function contactsOf(event) {
   for (const v of event.venueLocalCrew?.localCrewContacts ?? []) {
     push({ kind: "local crew", name: v.contactName ?? v.name, title: v.title, phone: v.phone, email: v.email });
   }
-  for (const v of event.promoterContacts ?? []) {
-    push({ kind: "promoter", name: v.contactName ?? v.name, title: v.title, company: event.promoterName, phone: v.phone, email: v.email });
+  // Master Tour splits one promoter into rows per phone/email: merge them into one card.
+  const promoterRows = event.promoterContacts ?? [];
+  if (promoterRows.length) {
+    const company = /no company/i.test(event.promoterName ?? "") ? "" : clean(event.promoterName);
+    const names = [...new Set(promoterRows.map((v) => clean(v.contactName ?? v.name)).filter(Boolean))];
+    const phones = promoterRows.filter((v) => clean(v.phone)).map((v) => `${clean(v.phone)}${clean(v.title) ? ` (${clean(v.title)})` : ""}`);
+    const emails = [...new Set(promoterRows.map((v) => clean(v.email)).filter(Boolean))];
+    push({
+      kind: "promoter",
+      name: names.join(", "),
+      title: "Promoter",
+      company,
+      phone: phones[0]?.replace(/\s*\(.*\)$/, "") ?? "",
+      email: emails[0] ?? "",
+      notes: [...phones.slice(1).map((p) => `Phone: ${p}`), ...emails.slice(1).map((e) => `Email: ${e}`)].join("\n"),
+    });
   }
   for (const p of [...(event.attachedContacts ?? [])]) {
     const name = clean(p.preferredName) || [p.firstName, p.lastName].map(clean).filter(Boolean).join(" ");
@@ -382,11 +409,7 @@ for (const day of showDays.sort((a, b) => a.date.localeCompare(b.date))) {
 
   // Contacts, links, profile.
   for (const ev2 of events) {
-    for (const c of contactsOf(ev2)) {
-      const id = `${venueId}-${hash(c.kind, norm(c.name), norm(c.title), c.phone.replace(/\D/g, ""), c.email.toLowerCase())}`;
-      const prev = plan.contacts.get(id);
-      if (!prev || prev.lastSeen < day.date) plan.contacts.set(id, { ...c, venueId, source: SOURCE, lastSeen: day.date });
-    }
+    for (const c of contactsOf(ev2)) addContact(venueId, day.date, c, SOURCE);
     const site = clean(ev2.venuePrimaryUrlHref || ev2.venuePrimaryUrl);
     for (const k of ["venuePublicNotes", "promoterNotes", "venueFeaturedDetails"]) {
       for (const l of linksIn(ev2[k], label(k.replace(/^venue/, "")).toLowerCase())) if (l.url !== site) addLink(venueId, day.date, l);
@@ -529,10 +552,17 @@ for (const entry of manifest) {
       sourceTab: t.tab.trim(),
       archiveUrl: entry.archiveUrl ?? "",
     });
-    for (const c of t.contacts) {
-      const cid = `${hit.venueId}-${hash(c.kind, norm(c.name), norm(c.title), c.phone.replace(/\D/g, ""), c.email.toLowerCase())}`;
-      const prev = plan.contacts.get(cid);
-      if (!prev || prev.lastSeen < hit.date) plan.contacts.set(cid, { ...c, venueId: hit.venueId, source: entry.label, lastSeen: hit.date });
+    for (const c of t.contacts) addContact(hit.venueId, hit.date, c, entry.label);
+    // Some tabs put the promoter (or client) with phone/email in the Client line.
+    const clientLine = clean(t.header.client);
+    if (/@|\d{3}[\s.)-]*\d{3}[\s.-]*\d{4}/.test(clientLine)) {
+      const email = clientLine.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/)?.[0] ?? clean(t.header.event).match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/)?.[0] ?? "";
+      const phone = clientLine.match(/\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}/)?.[0] ?? "";
+      const name = clean(clientLine.split(/\s{2,}|promoter|\d/i)[0]);
+      addContact(hit.venueId, hit.date, {
+        kind: /promoter/i.test(clientLine) ? "promoter" : "other",
+        name, title: /promoter/i.test(clientLine) ? "Promoter" : "Client", company: "", phone, email, notes: clientLine,
+      }, entry.label);
     }
   }
 }
@@ -544,6 +574,7 @@ const google = [...plan.links.values()].filter((l) => /google\.com/.test(l.url))
 console.log(`Master Tour show days played: ${showDays.length} (events pulled for ${showDays.length - counts.noEvents})`);
 console.log(`  already in the map: ${counts.matchedDates}   new: ${counts.newShowDays}`);
 console.log(`Venues: ${plan.newVenues.size} new, ${counts.pinsUpgraded} pins upgraded to exact, ${counts.unknownNamed} "Venue unknown" dates named`);
+console.log(`Promoter contacts: ${[...plan.contacts.values()].filter((c) => c.kind === "promoter").length} at ${new Set([...plan.contacts.values()].filter((c) => c.kind === "promoter").map((c) => c.venueId)).size} venues`);
 console.log(`Contacts: ${plan.contacts.size} across ${new Set([...plan.contacts.values()].map((c) => c.venueId)).size} venues`);
 console.log(`Links: ${plan.links.size} (${google.length} Google Docs/Sheets/Drive)`);
 console.log(`Venue profiles: ${plan.details.size}   Day notes: ${plan.dayNotes.size}`);
@@ -572,7 +603,7 @@ const writes = [
   ...[...plan.venueUpdates].map(([id, d]) => ["venues", id, { ...d, ...stamp }, true]),
   ...[...plan.newShows].map(([id, d]) => ["venueShows", id, { ...d, ...stamp, deleted: false }, false]),
   ...[...plan.showMoves].map(([id, venueId]) => ["venueShows", id, { venueId, source: `${SOURCE} venue name`, ...stamp }, true]),
-  ...[...plan.contacts].map(([id, d]) => ["venueContacts", id, { ...d, importedAt: FieldValue.serverTimestamp() }, true]),
+  ...[...plan.contacts].map(([id, d]) => ["venueContacts", id, { ...d, importedAt: FieldValue.serverTimestamp() }, false]),
   ...[...plan.links].map(([id, d]) => ["venueLinks", id, { ...d, importedAt: FieldValue.serverTimestamp() }, true]),
   ...[...plan.dayNotes].map(([id, d]) => ["venueDayNotes", id, { ...d, importedAt: FieldValue.serverTimestamp() }, false]),
   ...[...plan.advances].map(([id, d]) => ["venueAdvances", id, { ...d, importedAt: FieldValue.serverTimestamp() }, false]),
@@ -588,6 +619,19 @@ for (let i = 0; i < writes.length; i += 400) {
   await batch.commit();
   console.log(`  wrote ${Math.min(i + 400, writes.length)}/${writes.length}`);
 }
+
+// Imported contacts not in this plan are stale (reclassified or cleaned): remove them.
+// Only imported ones (source Master Tour or a production sheet); none are edited in the app.
+const importedSources = new Set([SOURCE, ...manifest.map((m) => m.label)]);
+const staleContacts = (await db.collection("venueContacts").get()).docs.filter(
+  (d) => !plan.contacts.has(d.id) && importedSources.has(d.data().source),
+);
+for (let i = 0; i < staleContacts.length; i += 400) {
+  const batch = db.batch();
+  for (const d of staleContacts.slice(i, i + 400)) batch.delete(d.ref);
+  await batch.commit();
+}
+console.log(`Removed ${staleContacts.length} stale imported contacts.`);
 
 // "Venue unknown" venues left with no dates are soft-deleted.
 const moved = new Set(plan.showMoves.keys());
