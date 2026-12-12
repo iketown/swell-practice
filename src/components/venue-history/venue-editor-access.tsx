@@ -1,6 +1,6 @@
 "use client";
 
-import { sendPasswordResetEmail, signInWithEmailAndPassword } from "firebase/auth";
+import { type Auth, sendPasswordResetEmail, signInWithEmailAndPassword } from "firebase/auth";
 import { CopyIcon, MailIcon, Trash2Icon, UserPlusIcon } from "lucide-react";
 import { type FormEvent, useCallback, useEffect, useId, useState } from "react";
 import { toast } from "sonner";
@@ -11,6 +11,19 @@ import { Field, FieldDescription, FieldGroup, FieldLabel } from "@/components/ui
 import { Input } from "@/components/ui/input";
 import { useAdmin } from "@/hooks/use-admin";
 import { auth } from "@/lib/firebase";
+
+/**
+ * Set-password email that returns to /venues. If this site's domain isn't in
+ * Firebase Auth's authorized domains, send it without the return link.
+ */
+async function sendSetPasswordEmail(firebaseAuth: Auth, email: string) {
+  try {
+    await sendPasswordResetEmail(firebaseAuth, email, { url: `${window.location.origin}/venues` });
+  } catch (error) {
+    if ((error as { code?: string }).code !== "auth/unauthorized-continue-uri") throw error;
+    await sendPasswordResetEmail(firebaseAuth, email);
+  }
+}
 
 export type VenueEditorState = { email: string; role: "master" | "editor" } | null;
 
@@ -82,7 +95,7 @@ export function VenueSignInDialog({ open, onOpenChange }: { open: boolean; onOpe
     }
     setBusy(true);
     try {
-      await sendPasswordResetEmail(auth, email.trim(), { url: `${window.location.origin}/venues` });
+      await sendSetPasswordEmail(auth, email.trim());
       setMessage("If that email has access, a set-password link is on its way. Check your inbox.");
     } catch {
       setMessage("Couldn't send the email. Check the address and try again.");
@@ -172,7 +185,7 @@ export function VenueEditorsDialog({ open, onOpenChange }: { open: boolean; onOp
   async function emailReset(target: string) {
     if (!auth) return;
     try {
-      await sendPasswordResetEmail(auth, target, { url: `${window.location.origin}/venues` });
+      await sendSetPasswordEmail(auth, target);
       toast.success(`Sent a set-password email to ${target}.`);
     } catch {
       toast.error("Couldn't send the email.");

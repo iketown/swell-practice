@@ -89,7 +89,16 @@ export async function inviteVenueEditor(email: string, addedBy: string, continue
     created = true;
   }
   await editors().doc(email).set({ addedBy, addedAt: FieldValue.serverTimestamp() });
-  const link = await auth.generatePasswordResetLink(email, { url: continueUrl });
+  let link: string;
+  try {
+    link = await auth.generatePasswordResetLink(email, { url: continueUrl });
+  } catch (error) {
+    // The site's domain isn't in Firebase Auth's authorized domains: the link
+    // still works without the "continue" button back to /venues.
+    if ((error as { code?: string }).code !== "auth/unauthorized-continue-uri") throw error;
+    console.warn(`Add ${new URL(continueUrl).hostname} to Firebase Auth authorized domains for a link back to /venues.`);
+    link = await auth.generatePasswordResetLink(email);
+  }
   return { email, created, link };
 }
 
